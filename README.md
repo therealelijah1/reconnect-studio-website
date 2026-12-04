@@ -15,8 +15,9 @@ The live site at **studioreconnect.com**. A hand-coded rebuild of the original F
 
 ## Publishing
 
-Cloudflare builds from the `main` branch. Every push to `main` goes live on studioreconnect.com
-within about a minute. No build command is needed; the deploy command is `npx wrangler deploy`.
+A GitHub Action (`.github/workflows/deploy.yml`) runs `wrangler deploy` on every push to `main`,
+so changes go live on studioreconnect.com within about a minute. It uses the repository secret
+`CLOUDFLARE_API_TOKEN`. You can also re-run it by hand from the Actions tab.
 
 ## Notes
 
