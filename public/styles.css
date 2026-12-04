@@ -204,8 +204,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .hero__title {
   font-family: var(--font-display); font-weight: 600;
   font-size: clamp(36px, 6.4vw, 60px); line-height: 1.04; letter-spacing: -0.025em;
-  max-width: 15ch;
+  max-width: 16ch;
 }
+@media (min-width: 900px) { .hero__title { max-width: 21ch; } }
 .hero__lead { max-width: 60ch; color: rgba(255,255,255,.86); font-size: clamp(15px, 1.6vw, 17px); font-weight: 300; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 .hero__marquee { margin-top: clamp(56px, 8vw, 72px); padding: 22px 0 26px; border-top: 1px solid rgba(255,255,255,.12); }

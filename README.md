@@ -15,9 +15,19 @@ The live site at **studioreconnect.com**. A hand-coded rebuild of the original F
 
 ## Publishing
 
-A GitHub Action (`.github/workflows/deploy.yml`) runs `wrangler deploy` on every push to `main`,
-so changes go live on studioreconnect.com within about a minute. It uses the repository secret
-`CLOUDFLARE_API_TOKEN`. You can also re-run it by hand from the Actions tab.
+The site is the Cloudflare Worker **reconnect-studio-website**, attached to `studioreconnect.com`
+and `www.studioreconnect.com`.
+
+**Today:** run `python3 build.py`, then in Cloudflare open Workers & Pages → reconnect-studio-website →
+New deployment, and upload `dist/index.html`. (The bundle inlines the CSS and JS, because the dashboard
+uploader serves separate .css/.js files without content types.)
+
+**Automatic option:** `.github/workflows/deploy.yml` deploys `public/` on every push to `main` once the
+repository secret `CLOUDFLARE_API_TOKEN` exists (Cloudflare token template "Edit Cloudflare Workers").
+Until that secret is added the workflow fails harmlessly.
+
+The previous Worker, **studiowebsite**, is detached from the domain but not deleted. The Cloudflare
+redirect rule "Redirect to Framer site" is switched off; switch it on to send visitors to Framer again.
 
 ## Notes
 
