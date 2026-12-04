@@ -1,0 +1,10 @@
+{
+  // Cloudflare Worker that serves the static site in ./public
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "reconnect-studio-website",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  }
+}

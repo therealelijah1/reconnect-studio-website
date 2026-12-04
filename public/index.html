@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reconnect Studio — Website, Brand & Product Design</title>
+  <meta name="description" content="Reconnect Studio is a digital design studio creating conversion-focused websites, landing pages, brand identities and digital products for startups and growing companies worldwide." />
+  <link rel="canonical" href="https://studioreconnect.com/" />
+  <meta property="og:title" content="Reconnect Studio — Website, Brand & Product Design" />
+  <meta property="og:description" content="Website, brand and product design for growing businesses." />
+  <meta property="og:url" content="https://studioreconnect.com/" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#121210" />
+  <link rel="icon" href="https://framerusercontent.com/images/2nPA6o4Shs7ROQoJKMWu8PVpsgo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Mona+Sans:wght@300..800&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://framerusercontent.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Logo symbol, reused in the nav and footer. Colours come from CSS variables. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 182 45">
+      <g fill="var(--logo-letters, #fff)">
+        <path d="M177.116 29.751C175.329 29.751 173.996 29.325 173.116 28.473C172.237 27.621 171.797 26.26 171.797 24.389L171.797 11.698L167.692 11.698L167.692 7.467L171.797 7.467L171.797 1.184L177.033 .64L177.033 7.467L181.724 7.467L181.724 11.698L177.033 11.698L177.033 23.426C177.033 24.18 177.207 24.703 177.556 24.997C177.905 25.29 178.415 25.436 179.085 25.436L181.766 25.436L181.766 29.751Z"/>
+        <path d="M157.238 30.128C155.59 30.128 154.096 29.855 152.756 29.311C151.415 28.767 150.257 27.985 149.279 26.966C148.302 25.946 147.562 24.731 147.059 23.321C146.556 21.911 146.305 20.341 146.305 18.609C146.305 16.878 146.563 15.3 147.08 13.876C147.597 12.452 148.344 11.23 149.321 10.211C150.298 9.192 151.471 8.41 152.84 7.865C154.208 7.321 155.73 7.048 157.405 7.048C159.248 7.048 160.889 7.39 162.326 8.075C163.765 8.759 164.923 9.708 165.803 10.923C166.683 12.137 167.178 13.555 167.29 15.174L162.18 15.174C162.012 14.337 161.698 13.639 161.237 13.08C160.777 12.522 160.204 12.096 159.52 11.802C158.836 11.509 158.089 11.362 157.279 11.362C156.357 11.362 155.548 11.537 154.85 11.886C154.152 12.235 153.558 12.731 153.07 13.373C152.581 14.015 152.211 14.776 151.96 15.656C151.708 16.535 151.582 17.52 151.582 18.609C151.582 20.2 151.82 21.527 152.295 22.588C152.769 23.649 153.433 24.452 154.284 24.996C155.136 25.541 156.12 25.813 157.237 25.813C158.187 25.813 159.018 25.646 159.729 25.31C160.442 24.975 161.021 24.507 161.468 23.907C161.915 23.307 162.194 22.616 162.306 21.834L167.374 21.834C167.262 23.509 166.753 24.968 165.845 26.211C164.938 27.454 163.751 28.417 162.285 29.101C160.819 29.785 159.136 30.127 157.238 30.127Z"/>
+        <path d="M134.761 30.128C132.5 30.128 130.58 29.66 129.002 28.725C127.425 27.789 126.217 26.463 125.379 24.746C124.541 23.028 124.122 21.025 124.122 18.735C124.122 16.361 124.541 14.302 125.379 12.557C126.217 10.812 127.418 9.464 128.982 8.515C130.545 7.565 132.402 7.091 134.552 7.091C137.009 7.091 139.027 7.628 140.605 8.703C142.182 9.778 143.32 11.265 144.018 13.164C144.717 15.063 144.954 17.241 144.73 19.699L129.233 19.699C129.233 21.123 129.463 22.317 129.924 23.28C130.385 24.243 131.027 24.969 131.85 25.458C132.674 25.947 133.644 26.191 134.761 26.191C136.074 26.191 137.142 25.912 137.966 25.353C138.789 24.795 139.341 24.055 139.62 23.133L144.563 23.133C144.339 24.585 143.781 25.835 142.887 26.882C141.994 27.929 140.849 28.732 139.452 29.29C138.056 29.849 136.493 30.128 134.761 30.128ZM129.233 16.892L128.772 16.347L140.123 16.347L139.62 16.934C139.676 15.566 139.494 14.448 139.076 13.583C138.657 12.717 138.057 12.075 137.275 11.656C136.493 11.237 135.585 11.028 134.552 11.028C133.491 11.028 132.569 11.251 131.787 11.698C131.006 12.144 130.391 12.808 129.945 13.687C129.498 14.567 129.261 15.635 129.233 16.892Z"/>
+        <path d="M100.976 29.751L100.976 7.467L106.002 7.467L106.212 11.698L106.463 11.698C107.106 10.134 108.083 8.968 109.395 8.2C110.708 7.432 112.174 7.048 113.793 7.048C114.91 7.048 115.95 7.223 116.914 7.572C117.877 7.921 118.715 8.465 119.427 9.205C120.139 9.945 120.697 10.909 121.102 12.095C121.507 13.282 121.709 14.713 121.709 16.389L121.709 29.75L116.474 29.75L116.474 17.519C116.474 16.123 116.306 14.971 115.971 14.064C115.636 13.156 115.126 12.479 114.442 12.033C113.758 11.586 112.871 11.362 111.782 11.362C110.61 11.362 109.611 11.642 108.787 12.2C107.964 12.759 107.328 13.499 106.881 14.42C106.435 15.342 106.211 16.361 106.211 17.478L106.211 29.751Z"/>
+        <path d="M76.783 29.751L76.783 7.467L81.81 7.467L82.019 11.698L82.27 11.698C82.913 10.134 83.89 8.968 85.202 8.2C86.515 7.432 87.981 7.048 89.6 7.048C90.717 7.048 91.758 7.223 92.721 7.572C93.684 7.921 94.522 8.465 95.234 9.205C95.946 9.945 96.504 10.909 96.909 12.095C97.314 13.282 97.516 14.713 97.516 16.389L97.516 29.75L92.281 29.75L92.281 17.519C92.281 16.123 92.113 14.971 91.778 14.064C91.443 13.156 90.933 12.479 90.249 12.033C89.565 11.586 88.678 11.362 87.589 11.362C86.417 11.362 85.418 11.642 84.594 12.2C83.771 12.759 83.135 13.499 82.689 14.42C82.242 15.342 82.018 16.361 82.018 17.478L82.018 29.751Z"/>
+        <path d="M23.23 30.128C20.968 30.128 19.048 29.66 17.471 28.725C15.893 27.789 14.685 26.463 13.848 24.746C13.01 23.028 12.591 21.025 12.591 18.735C12.591 16.361 13.01 14.302 13.848 12.557C14.685 10.812 15.886 9.464 17.45 8.515C19.014 7.565 20.87 7.091 23.021 7.091C25.478 7.091 27.495 7.628 29.073 8.703C30.651 9.778 31.789 11.265 32.487 13.164C33.185 15.063 33.422 17.241 33.199 19.699L17.701 19.699C17.701 21.123 17.931 22.317 18.392 23.28C18.853 24.243 19.495 24.969 20.319 25.458C21.143 25.947 22.113 26.191 23.23 26.191C24.543 26.191 25.611 25.912 26.434 25.353C27.258 24.795 27.81 24.055 28.089 23.133L33.031 23.133C32.808 24.585 32.249 25.835 31.356 26.882C30.463 27.929 29.317 28.732 27.921 29.29C26.525 29.849 24.961 30.128 23.23 30.128ZM17.701 16.892L17.24 16.347L28.591 16.347L28.089 16.934C28.144 15.566 27.963 14.448 27.544 13.583C27.125 12.717 26.525 12.075 25.743 11.656C24.961 11.237 24.053 11.028 23.02 11.028C21.959 11.028 21.038 11.251 20.256 11.698C19.474 12.144 18.86 12.808 18.413 13.687C17.966 14.567 17.729 15.635 17.701 16.892Z"/>
+        <path d="M0 29.751L0 7.467L4.733 7.467L4.985 11.195L5.152 11.195C5.655 9.771 6.471 8.745 7.602 8.117C8.733 7.488 10.025 7.174 11.477 7.174C11.728 7.174 11.958 7.174 12.168 7.174C12.377 7.174 12.58 7.174 12.775 7.174L12.775 12.117C12.607 12.117 12.405 12.109 12.168 12.096C11.93 12.082 11.672 12.075 11.393 12.075C10.052 12.075 8.935 12.291 8.042 12.724C7.149 13.157 6.471 13.778 6.011 14.588C5.55 15.398 5.292 16.389 5.236 17.562L5.236 29.751Z"/>
+      </g>
+      <path fill="var(--logo-mark, #fc3108)" d="M59.008 14.345C59.008 14.346 60.621 13.013 62.365 12.395C64.912 11.493 68.015 13.017 69.365 15.253C70.777 17.592 70.356 20.868 68.423 22.782C67.444 23.752 66.173 24.412 64.851 24.761C63.166 25.205 61.236 24.267 59.872 23.328C59.002 22.731 58.282 21.483 57.91 20.498C57.374 19.078 57.758 17.353 57.205 15.673C56.985 15.007 56.807 14.373 56.404 13.415C55.441 11.702 54.711 10.778 53.13 9.524C52.133 8.732 51.417 8.326 50.56 7.959C48.858 7.231 47.786 7.176 45.987 7.207C44.719 7.229 43.682 7.269 42.476 7.67C41.183 8.101 39.92 8.777 38.964 9.759C37.334 11.434 36.877 11.701 35.939 13.951C34.911 16.419 34.839 17.828 35.096 20.468C35.418 21.789 35.59 22.331 36.084 23.337C37.556 26.334 40.41 28.836 43.699 29.588C45.445 29.987 47.276 29.848 49.696 29.347C51.328 28.753 52.117 28.263 53.405 27.176C52.413 25.851 51.325 24.295 50.929 22.639C50.14 23.35 49.493 23.93 48.499 24.338C47.268 24.843 46.135 24.779 44.812 24.545C41.704 23.997 39.86 20.676 40.096 17.699C40.256 15.658 41.173 14.383 42.831 13.197C43.806 12.499 45.169 12.029 46.373 12.042C47.128 12.05 47.448 12.215 48.561 12.576C49.649 13.216 50.256 13.523 51.155 14.427C51.86 15.134 52.168 16.222 52.359 17.035C52.551 17.856 52.658 18.595 52.715 19.434C52.86 21.539 53.471 23.077 54.603 24.818C55.312 25.91 56.049 26.741 57.446 27.704C60.075 29.516 63.076 30.27 66.271 29.569C68.096 29.168 69.205 28.509 71.198 27.192C72.619 25.728 73.342 25.11 74.152 23.242C75.289 20.623 75.636 17.603 74.623 14.834C73.627 12.111 71.883 9.641 69.165 8.332C67.639 7.597 66.231 7.2 64.717 7.121C62.576 7.009 60.004 7.455 58.203 8.64C57.669 8.991 57.151 9.423 56.613 9.959C57.711 11.291 58.558 12.827 59.008 14.345Z"/>
+      <g fill="var(--logo-letters, #fff)" font-family="Inter, Arial, sans-serif" font-size="6.1" font-weight="600" letter-spacing=".55">
+        <text x="48.3" y="41.9">YOU SPEAK</text>
+        <text x="95" y="41.9">WE DESIGN</text>
+      </g>
+      <path fill="var(--logo-divider, #fc3108)" d="M90.733 35.396H91.538V44.011H90.733Z"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="nav" data-nav>
+    <div class="nav__bar">
+      <a class="nav__logo" href="#top" aria-label="Reconnect Studio home">
+        <svg viewBox="0 0 182 45" role="img" aria-hidden="true"><use href="#logo" /></svg>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#portfolio">Works</a>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="btn btn--light nav__cta" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">
+        <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        Book A Call
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__menu" id="mobile-menu" hidden data-nav-menu>
+      <a href="#portfolio">Works</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a class="btn btn--light" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">
+        <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        Book A Call
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <p class="pill"><span class="pill__dot pill__dot--live"></span>Open to New Partnerships for Q3 2026</p>
+        <h1 class="hero__title">Website, Brand &amp; Product Design for Growing Businesses.</h1>
+        <p class="hero__lead">Reconnect Studio is a digital design studio creating conversion-focused websites, user-centered experiences, landing pages, brand identities and digital products for startups and growing companies worldwide.</p>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            Book A Call
+          </a>
+          <a class="btn btn--dark" href="#portfolio">
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            View Our Work
+          </a>
+        </div>
+      </div>
+      <div class="marquee hero__marquee" aria-label="Services">
+        <div class="marquee__track" data-marquee>
+          <span class="chip"><i class="ico ico--code"></i>Framer Development</span>
+          <span class="chip"><i class="ico ico--box"></i>Branding</span>
+          <span class="chip"><i class="ico ico--book"></i>Graphic Design</span>
+          <span class="chip"><i class="ico ico--layout"></i>Landing Pages</span>
+          <span class="chip"><i class="ico ico--pen"></i>Product Design</span>
+          <span class="chip"><i class="ico ico--code"></i>Website Design</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro statement -->
+    <section class="statement">
+      <div class="container container--narrow">
+        <svg class="statement__hello" viewBox="0 0 77 24" fill="none" role="img" aria-label="hello">
+          <path d="M1.04 19.99C4.35 18.15 7.36 15.79 10.78 11.76C13.1 9.02 14.35 5.88 14.41 3.72C14.44 2.11 13.66.89 12.21.89C10.6.89 9.59 2.11 8.96 4.91C8.28 7.99 7.77 11.52 6.49 22.84" stroke="#FF4D00" stroke-width="2" stroke-linecap="round"/>
+          <path d="M6.62 21.74C7.27 15.97 9.77 11.77 12.96 11.77C14.86 11.77 16.07 13.28 15.73 15.46C15.53 16.74 15.31 18.05 15.05 19.57C14.74 21.47 15.62 22.96 18.25 22.96C22.1 22.96 26.3 20.82 28.45 17.51C29.18 16.38 29.48 15.37 29.51 14.39C29.54 12.6 28.53 11.26 26.74 11.26C24.48 11.26 22.75 13.82 22.75 17.1C22.75 20.61 24.66 23.08 28.7 23.08C34.21 23.08 40.3 16.47 43.1 9.1C43.89 7.02 44.19 5.09 44.19 3.74C44.19 2.14 43.68.91 42.26.91C40.86.91 39.93 1.99 39.1 3.71C38.12 5.7 37.4 8.57 37.1 11.81C36.36 19.96 38.03 22.96 41.99 22.96C46.8 22.96 52.14 16.26 54.87 9.08C55.66 7.02 55.95 5.09 55.95 3.74C55.95 2.14 55.45.91 54.02.91C52.62.91 51.69 1.99 50.86 3.71C49.88 5.7 49.16 8.57 48.87 11.81C48.12 19.96 49.79 22.96 53.33 22.96C56.86 22.96 58.78 19.88 59.94 16.61C61.07 13.37 62.47 11.38 65.39 11.38C67.8 11.38 69.71 13.17 69.71 16.53C69.71 20.25 67.29 23.05 64.24 23.08C61.56 23.11 59.79 20.94 59.97 17.66C60.18 14.03 62.38 11.38 65.27 11.38C66.94 11.38 68.34 12.12 69.44 12.93C72.43 15.1 74.72 13.76 75.61 11.61" stroke="#FF4D00" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <p class="statement__text" data-reveal-words>Reconnect helps ambitious companies &amp; businesses turn that first impression into something clearer, more credible and more compelling—through thoughtful strategy, distinctive design and high-quality digital execution.</p>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="pill"><span class="pill__dot"></span>Approach Style</p>
+          <h2 class="h2">A thoughtful process <br class="br-md" />from strategy to launch</h2>
+          <p class="section__lead">We bring strategy, design, and development together to turn complex business goals into clear, compelling digital experiences—without unnecessary layers or handoffs.</p>
+        </div>
+        <div class="grid grid--3">
+          <article class="card step">
+            <div class="step__top"><span class="step__num">01</span><span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span></div>
+            <h3 class="step__title"><span class="sq" aria-hidden="true"></span>Strategy &amp; Planning</h3>
+            <p>We start by understanding your vision and business goals. Through in-depth research and strategic planning, we define the core structure and key elements needed for your project.</p>
+          </article>
+          <article class="card step">
+            <div class="step__top"><span class="step__num">02</span><span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span></div>
+            <h3 class="step__title"><span class="sq" aria-hidden="true"></span>Design &amp; Development</h3>
+            <p>Our team crafts a visually stunning and functional design that aligns with your brand. We focus on responsive layouts, and high-performance development to ensure a smooth experience.</p>
+          </article>
+          <article class="card step">
+            <div class="step__top"><span class="step__num">03</span><span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span></div>
+            <h3 class="step__title"><span class="sq" aria-hidden="true"></span>Launch &amp; Growth</h3>
+            <p>Once everything is tested and refined, we launch your project with precision. Post-launch, we provide ongoing support, updates, and strategies to help you scale and maximize results.</p>
+          </article>
+        </div>
+        <div class="center-row">
+          <a class="btn btn--light" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            Contact Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section section--bordered" id="portfolio">
+      <div class="container">
+        <div class="meta-bar">
+          <span class="meta-bar__label"><span class="sq" aria-hidden="true"></span>Featured Works</span>
+          <span class="meta-bar__mid">(Reconnect® — 01)</span>
+          <span>©2026</span>
+        </div>
+        <div class="section__head section__head--center">
+          <p class="pill"><span class="pill__dot"></span>Portfolio</p>
+          <h2 class="h2">Recent Works®</h2>
+          <p class="section__lead">Explore a collection of high-quality, innovative designs crafted to elevate brands and captivate audiences. Each project reflects our commitment to creativity and excellence.</p>
+        </div>
+
+        <div class="works">
+          <div class="works__col">
+            <a class="work" href="https://www.behance.net/reconnectstudio" target="_blank" rel="noopener">
+              <div class="work__media"><img src="https://framerusercontent.com/images/nMYZjZmMT8xc78TnUK8Yx64ooI.gif" alt="Shight Vault e-commerce website" width="515" height="386" loading="lazy" /></div>
+              <div class="work__info"><h3>Shight Vault E-commerce Website</h3><p>Web Design, Framer Development</p></div>
+            </a>
+            <a class="work" href="https://www.behance.net/reconnectstudio" target="_blank" rel="noopener">
+              <div class="work__media"><img src="https://framerusercontent.com/images/phUOYadSAbDnAPtGVhcECa8PBA.png" alt="Social media visuals for Olilfood" width="515" height="515" loading="lazy" /></div>
+              <div class="work__info"><h3>Social Visuals for Olilfood</h3><p>Branding, Visual Design, Art Direction</p></div>
+            </a>
+            <a class="work" href="https://www.behance.net/reconnectstudio" target="_blank" rel="noopener">
+              <div class="work__media"><img src="https://framerusercontent.com/images/SHWbR3HbR58AB9kqX0nmDvK14A8.jpg" alt="MinutesMed mobile app screens" width="515" height="438" loading="lazy" /></div>
+              <div class="work__info"><h3>MinutesMed Mobile App</h3><p>Mobile App, UI/UX Design, User Experience</p></div>
+            </a>
+          </div>
+          <div class="works__col">
+            <a class="work" href="https://www.behance.net/reconnectstudio" target="_blank" rel="noopener">
+              <div class="work__media"><img src="https://framerusercontent.com/images/Uk037tLXN4Wmt3ntQGds3RJ9FA.gif" alt="See2ru Therapy brand applications" width="515" height="335" loading="lazy" /></div>
+              <div class="work__info"><h3>See2ru Therapy Branding</h3><p>Logo Design, Branding, Brand Strategy</p></div>
+            </a>
+            <a class="work" href="https://www.behance.net/reconnectstudio" target="_blank" rel="noopener">
+              <div class="work__media"><img src="https://framerusercontent.com/images/sXZNKLCpLaD4OVce1s9npaZ5RlA.png" alt="Copytide website design" width="515" height="643" loading="lazy" /></div>
+              <div class="work__info"><h3>Copytide Website</h3><p>Framer Development, UI/UX Design</p></div>
+            </a>
+            <a class="work" href="https://www.behance.net/reconnectstudio" target="_blank" rel="noopener">
+              <div class="work__media"><img src="https://framerusercontent.com/images/ds8dW4FTUQIRJHSZuyYxgKbrgs.png" alt="Career Focus Area brand identity" width="515" height="330" loading="lazy" /></div>
+              <div class="work__info"><h3>Career Focus Area Branding</h3><p>Brand Design, Branding, Logo Design</p></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="center-row">
+          <a class="btn btn--light" href="https://www.behance.net/reconnectstudio" target="_blank" rel="noopener">
+            <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            See More Works
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats" aria-label="Studio in numbers">
+      <div class="container stats__grid">
+        <div class="stat"><span class="stat__num" data-count="5" data-suffix="+">5+</span><span class="stat__label">Companies Worked With</span></div>
+        <div class="stat"><span class="stat__num" data-count="15">15</span><span class="stat__label">Satisfied Clients &amp; Partners</span></div>
+        <div class="stat"><span class="stat__num" data-count="50" data-suffix="+">50+</span><span class="stat__label">Projects Completed Worldwide</span></div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 class="h2">Our Services</h2>
+          <p class="section__lead">From landing pages to full websites, brand identity and product interfaces, we design clean digital experiences built for speed, clarity, and business growth.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Services">
+          <button class="tab is-active" role="tab" id="tab-1" aria-selected="true" aria-controls="panel-1">Landing Pages</button>
+          <button class="tab" role="tab" id="tab-2" aria-selected="false" aria-controls="panel-2" tabindex="-1">Websites</button>
+          <button class="tab" role="tab" id="tab-3" aria-selected="false" aria-controls="panel-3" tabindex="-1">Branding</button>
+          <button class="tab" role="tab" id="tab-4" aria-selected="false" aria-controls="panel-4" tabindex="-1">Web/ Mobile Apps</button>
+        </div>
+
+        <div class="service-wrap">
+          <article class="service" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+            <div class="service__top">
+              <div class="service__meta"><span class="step__num">01</span><span class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span></div>
+              <div class="service__time"><span>Done in</span><strong>⏱ 2 weeks</strong></div>
+              <h3 class="service__title">Conversion Landing Pages</h3>
+              <p class="service__desc">Designed for product launches, marketing campaigns, and lead generation.</p>
+              <div class="service__actions">
+                <a class="btn btn--primary btn--end" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">Book A Call<span class="btn__icon btn__icon--light" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                <a class="btn btn--light btn--end btn--accent-text" href="#contact">Send A Message<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+              </div>
+            </div>
+            <div class="service__body">
+              <h4>Deliverables:</h4>
+              <ul class="checks">
+                <li>High-converting landing page</li><li>Custom Framer Design</li><li>Launch support</li><li>Basic SEO Optimization</li><li>Performance Optimization</li><li>Responsive Design</li><li>Two Revision Rounds</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+            <div class="service__top">
+              <div class="service__meta"><span class="step__num">02</span><span class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></span></div>
+              <div class="service__time"><span>Done in</span><strong>⏱ 4 weeks</strong></div>
+              <h3 class="service__title">Growth Websites</h3>
+              <p class="service__desc">Designed and developed strategic marketing websites that communicate your value, strengthen your brand, and convert.</p>
+              <div class="service__actions">
+                <a class="btn btn--primary btn--end" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">Book A Call<span class="btn__icon btn__icon--light" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                <a class="btn btn--light btn--end btn--accent-text" href="#contact">Send A Message<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+              </div>
+            </div>
+            <div class="service__body">
+              <h4>Deliverables:</h4>
+              <ul class="checks">
+                <li>Full Responsive Website</li><li>5–15 Custom Pages</li><li>Custom Website Design</li><li>Conversion Optimization</li><li>SEO-Optimized Website</li><li>Launch Support</li><li>CMS Integration</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+            <div class="service__top">
+              <div class="service__meta"><span class="step__num">03</span><span class="dots" aria-hidden="true"><i></i><i></i><i class="on"></i><i></i></span></div>
+              <div class="service__time"><span>Done in</span><strong>⏱ 2 weeks</strong></div>
+              <h3 class="service__title">Branding Identity</h3>
+              <p class="service__desc">A strong brand creates recognition, builds trust, and sets the foundation for long-term growth.</p>
+              <div class="service__actions">
+                <a class="btn btn--primary btn--end" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">Book A Call<span class="btn__icon btn__icon--light" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                <a class="btn btn--light btn--end btn--accent-text" href="#contact">Send A Message<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+              </div>
+            </div>
+            <div class="service__body">
+              <h4>Deliverables:</h4>
+              <ul class="checks">
+                <li>Logo Suite</li><li>Visual Identity System</li><li>Brand Guidelines</li><li>Social Media Kit</li><li>Brand Discovery</li><li>Launch Support</li><li>Two Revision Rounds</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+            <div class="service__top">
+              <div class="service__meta"><span class="step__num">04</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i class="on"></i></span></div>
+              <div class="service__time"><span>Done in</span><strong>⏱ 4–6 weeks</strong></div>
+              <h3 class="service__title">Web/Mobile Apps</h3>
+              <p class="service__desc">From early-stage startups to established businesses, we create intuitive web and mobile experiences that solve real user problems while supporting your business objectives.</p>
+              <div class="service__actions">
+                <a class="btn btn--primary btn--end" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">Book A Call<span class="btn__icon btn__icon--light" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+                <a class="btn btn--light btn--end btn--accent-text" href="#contact">Send A Message<span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+              </div>
+            </div>
+            <div class="service__body">
+              <h4>Deliverables:</h4>
+              <ul class="checks">
+                <li>Complete Product UI</li><li>Functional &amp; Scalable Design System</li><li>Interactive Prototype</li><li>Developer Documentation</li><li>User Experience Design</li><li>Launch Support</li><li>3 Revision Rounds</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="services__marquees">
+        <div class="marquee"><div class="marquee__track" data-marquee>
+          <span class="chip"><i class="ico ico--code"></i>Framer Development</span>
+          <span class="chip"><i class="ico ico--box"></i>Branding</span>
+          <span class="chip"><i class="ico ico--book"></i>Graphic Design</span>
+          <span class="chip"><i class="ico ico--layout"></i>Landing Pages</span>
+          <span class="chip"><i class="ico ico--pen"></i>Product Design</span>
+          <span class="chip"><i class="ico ico--code"></i>Website Design</span>
+        </div></div>
+        <div class="marquee marquee--reverse"><div class="marquee__track" data-marquee>
+          <span class="chip"><i class="ico ico--deck"></i>Pitch Deck</span>
+          <span class="chip"><i class="ico ico--globe"></i>Website Management</span>
+          <span class="chip"><i class="ico ico--megaphone"></i>Social Media Visuals</span>
+          <span class="chip"><i class="ico ico--spark"></i>Icon Design</span>
+          <span class="chip"><i class="ico ico--pen"></i>Visual Design</span>
+          <span class="chip"><i class="ico ico--chat"></i>Brand Consultant</span>
+        </div></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <h2 class="h2 h2--left">Hear from what <br />our clients have to say.</h2>
+        <div class="quotes">
+          <figure class="card quote quote--featured">
+            <span class="quote__mark" aria-hidden="true">“</span>
+            <blockquote>Reconnect agency brought clarity to our vision from day one. The website feels polished, intuitive, and truly reflects who we are as a business. Their strategic approach made the entire process seamless.</blockquote>
+            <figcaption>
+              <img src="https://framerusercontent.com/images/EUYmAzBD9RnHC9NVjSR6i1lMJWg.png" alt="" width="38" height="38" loading="lazy" />
+              <span><strong>Godwin Otu</strong><small>Marketing Director @ Shigh Vault</small></span>
+            </figcaption>
+          </figure>
+          <!--
+            Hidden until confirmed as real client quotes. To show one, move it out of this comment.
+            <figure class="card quote"><span class="quote__mark" aria-hidden="true">“</span><blockquote>Working with Reconnect team felt like having an extension of our internal team. They challenged our thinking, improved our user experience, and delivered a website that we're proud to share with our customers.</blockquote><figcaption><img src="https://framerusercontent.com/images/crM9c4vRJaTu48KH4OaSKD1u8.jpg" alt="" width="38" height="38" loading="lazy" /><span><strong>Lianna Weber</strong><small>CEO, Blitz Sports</small></span></figcaption></figure>
+            <figure class="card quote"><span class="quote__mark" aria-hidden="true">“</span><blockquote>From branding to website development, every detail was handled with professionalism and care. The final result elevated our brand and gave us a stronger online presence.</blockquote><figcaption><img src="https://framerusercontent.com/images/latUVZ2hASr70VaunpAwyWitLs.jpg" alt="" width="38" height="38" loading="lazy" /><span><strong>Ben Harper</strong><small>CEO, Gemba Tools</small></span></figcaption></figure>
+            <figure class="card quote"><span class="quote__mark" aria-hidden="true">“</span><blockquote>Reconnect's design approach brought clarity to our complex data visualizations. Our users are thrilled!</blockquote><figcaption><img src="https://framerusercontent.com/images/DCUQF8lw30bHsW2sM1ums5hBoE.jpg" alt="" width="38" height="38" loading="lazy" /><span><strong>CFO Team</strong><small>CFO Resource Ltd.</small></span></figcaption></figure>
+            <figure class="card quote"><span class="quote__mark" aria-hidden="true">“</span><blockquote>The rebranding from Elly and the team exceeded our expectations. It's given us a competitive edge in our industry.</blockquote><figcaption><img src="https://framerusercontent.com/images/atK7yLdibLPUayFrvplmX5LrFyA.jpg" alt="" width="38" height="38" loading="lazy" /><span><strong>Natalie Rivera</strong><small>Brand Manager at UnityBrands</small></span></figcaption></figure>
+            <figure class="card quote"><span class="quote__mark" aria-hidden="true">“</span><blockquote>The redesign from Reconnect Studio transformed our brand image. We've seen a 30% increase in engagement since launch.</blockquote><figcaption><img src="https://framerusercontent.com/images/2ncr929ueFReE2WnFz5LxGPJ9wk.jpeg" alt="" width="38" height="38" loading="lazy" /><span><strong>John Micheals</strong><small>CMO of TechVista</small></span></figcaption></figure>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section section--bordered" id="about">
+      <div class="container">
+        <h2 class="h2 h2--left">About <span class="accent">Reconnect Studio</span></h2>
+        <div class="about">
+          <div class="about__person">
+            <div class="about__photo">
+              <img src="https://framerusercontent.com/images/uWezMdp36rAgxTe4qfYwXk4jU.jpg" alt="Elijah Nnabuife, founder of Reconnect Studio" width="370" height="352" loading="lazy" />
+              <img class="about__badge" src="https://framerusercontent.com/images/JpJ9ryMkQp811zxkS5X8I8Igdo.png" alt="" width="164" height="164" loading="lazy" />
+            </div>
+            <p class="about__name">Elijah Nnabuife</p>
+            <p class="about__role">Founder &amp; Designer @ Reconnect Studio</p>
+          </div>
+          <div class="about__text">
+            <p>Reconnect Studio was founded by <span class="accent">Elijah (Elly) Nnabuife,</span> a multidisciplinary designer and creative strategist with years of experience helping businesses transform ideas into impactful digital experiences.</p>
+            <p>I specialise in premium websites, app, product and brand design for startups and growing companies. Every project starts with strategy, so the final design doesn’t just look good. It builds trust, converts better, and moves real business metrics.</p>
+            <p class="about__history-label">My work history</p>
+            <ul class="history">
+              <li><span><strong>Reconnect Studio</strong><small>Founder &amp; Designer</small></span><time>2026</time></li>
+              <li><span><strong>UnifiedBeez</strong><small>Founding Product Designer</small></span><time>2025 – 2026</time></li>
+              <li><span><strong>Proven Promotion</strong><small>Creative Design Strategist</small></span><time>2024 – 2025</time></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ + CTA -->
+    <section class="section section--bordered" id="faq">
+      <div class="container">
+        <h2 class="h2 h2--left">Your questions <br /><span class="accent">answered.</span></h2>
+      </div>
+      <div class="container faq">
+        <div class="faq__list">
+          <details class="faq__item" open>
+            <summary><span class="faq__q">What does Reconnect Studio do?</span></summary>
+            <p>Reconnect Studio is a digital design studio specializing in website design, Framer development, landing pages, product design, UI/UX and brand identity.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__n">01</span><span class="faq__q">How much does a project cost?</span></summary>
+            <p>Every project is tailored to your business goals, scope, and requirements. Our services start at $1,500 for landing pages and scale based on complexity. During our discovery call, we'll discuss your objectives and provide a clear, detailed proposal with no hidden costs.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__n">02</span><span class="faq__q">How long does a project typically take?</span></summary>
+            <p>Project timelines vary depending on the scope and complexity.</p>
+            <ul class="faq__ul"><li>Landing Pages: Approximately 2 weeks</li><li>Marketing Websites: 2–4 weeks</li><li>Brand Identity: 1–2 weeks</li><li>Product Design: 3–6 weeks</li></ul>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__n">03</span><span class="faq__q">Do you only work with businesses in Europe?</span></summary>
+            <p>No. We work remotely with businesses around the world, including clients across Europe, the United States, and Nigeria. Our collaborative process is designed to make communication seamless regardless of your location.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__n">04</span><span class="faq__q">Do you offer ongoing support after the project is completed?</span></summary>
+            <p>Yes, I provide post-project support. This includes minor adjustments and answering questions about your new designs for up to 30 days after delivery. If there's a need for longer support, we can discuss a retainer.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__n">05</span><span class="faq__q">What happens after the project is completed?</span></summary>
+            <p>Launching your website or brand is just the beginning. We provide post-launch support to ensure everything runs smoothly, and businesses looking for continuous improvements can partner with us through our Growth Partner Retainer for ongoing design, Framer maintenance, optimization, and strategic creative support.</p>
+          </details>
+          <details class="faq__item">
+            <summary><span class="faq__n">06</span><span class="faq__q">Why should we choose Reconnect instead of another agency?</span></summary>
+            <p>We believe great design is more than aesthetics, it's a business tool. Every project begins with strategy and is crafted to help you build trust, improve user experience, and support measurable business growth. Rather than simply delivering design files, we focus on creating digital experiences that align with your goals and continue to deliver value long after launch.</p>
+          </details>
+        </div>
+        <aside class="cta-card">
+          <img src="https://framerusercontent.com/images/2nPA6o4Shs7ROQoJKMWu8PVpsgo.png" alt="" width="67" height="67" loading="lazy" />
+          <h3>Let's start your project. Book a free discovery call.</h3>
+          <p>Tell us what you’re building, where you are in the process, and what outcome matters most. We’ll help shape the next step.</p>
+          <a class="btn btn--primary btn--small" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">Book A Call</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="pill"><span class="pill__dot"></span>Contact Us</p>
+          <h2 class="h2">Your next digital <br class="br-md" />experience starts here</h2>
+          <p class="section__lead section__lead--narrow">Whether you're launching something new, rebuilding what's already there or ready to make your business look as good as the work behind it, let's talk.</p>
+        </div>
+        <form class="form" data-contact-form novalidate>
+          <div class="form__row">
+            <label class="field"><span>Name</span><input name="name" autocomplete="name" placeholder="Jane Smith" required /></label>
+            <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" placeholder="jane@company.com" required /></label>
+          </div>
+          <div class="form__row">
+            <label class="field"><span>Service</span>
+              <select name="service" required>
+                <option value="" disabled selected>Select…</option>
+                <option>Landing Page</option><option>Website</option><option>Branding</option><option>Mobile/Web App</option>
+              </select>
+            </label>
+            <label class="field"><span>Budget</span>
+              <select name="budget" required>
+                <option value="" disabled selected>Select…</option>
+                <option>$2,000</option><option>$3,000</option><option>$5,000</option><option>$10,000</option><option>$20,000</option>
+              </select>
+            </label>
+          </div>
+          <label class="field"><span>Message</span><textarea name="message" rows="4" placeholder="Write your request" required></textarea></label>
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button class="btn btn--primary btn--block" type="submit">Submit</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="marquee logos" aria-label="Brands we've worked with">
+        <div class="marquee__track" data-marquee>
+          <span class="logo-word logo-word--framer">Framer</span>
+          <span class="logo-word logo-word--contra">✦ contra</span>
+          <span class="logo-word logo-word--proven">proven</span>
+          <span class="logo-word logo-word--see2ru">SEE2RU THERAPY</span>
+          <img src="https://framerusercontent.com/images/umgLrZGrWzVLBLzRFKEzdXe474.png" alt="Tableshakers" width="169" height="53" loading="lazy" />
+          <img src="https://framerusercontent.com/images/B2oUHL4jzHj0izEEF2bRq5zeQXM.png" alt="Beacon" width="101" height="97" loading="lazy" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <h2 class="footer__title">Partner for premium <span class="rotator" data-rotator><span>websites</span><span>brands</span><span>apps</span></span> <br class="br-md" />that drive growth.</h2>
+      <div class="footer__cols">
+        <div><h3>Email</h3><a href="mailto:studiosreconnect@gmail.com">studiosreconnect@gmail.com</a></div>
+        <div><h3>Schedule A Call</h3><a href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">Book Now</a></div>
+        <div><h3>Social Network</h3>
+          <div class="socials">
+            <a href="https://www.linkedin.com/company/reconnect-studios/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94ZM20.44 13.3c0-3.1-1.66-4.55-3.87-4.55-1.79 0-2.59.98-3.03 1.67V8.5h-3.38c.05.95 0 11.5 0 11.5h3.38v-6.42c0-.34.02-.69.13-.93.27-.69.9-1.4 1.95-1.4 1.38 0 1.93 1.05 1.93 2.59V20h3.38l-.49-6.7Z"/></svg></a>
+            <a href="https://x.com/studioreconnect" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78L17.75 3Zm-1.08 16.2h1.7L7.4 4.73H5.58L16.67 19.2Z"/></svg></a>
+            <a href="https://wa.me/message/KYYOIW4BM64DL1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg></a>
+            <a href="https://www.instagram.com/studioreconnect/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.1 8.2c-.1-1.5-.4-2.8-1.5-3.8-1-1-2.3-1.4-3.8-1.5-1.5-.1-6-.1-7.6 0-1.5.1-2.8.4-3.8 1.4S3 6.7 2.9 8.2c-.1 1.5-.1 6 0 7.6.1 1.5.4 2.8 1.5 3.8 1 1 2.3 1.4 3.8 1.5 1.5.1 6 .1 7.6 0 1.5-.1 2.8-.4 3.8-1.5 1-1 1.4-2.3 1.5-3.8.1-1.6.1-6.1 0-7.6Zm-2 9.3a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.4.4s-4.2.1-5.4-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.4s-.1-4.2.4-5.4a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.4-.4s4.2-.1 5.4.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.4s.1 4.2-.4 5.4Z"/></svg></a>
+            <a href="https://www.behance.net/reconnectstudio" target="_blank" rel="noopener" aria-label="Behance"><svg viewBox="0 0 24 24"><path d="M9.2 11.4c.7-.4 1.2-1.1 1.2-2.1 0-2-1.5-2.8-3.4-2.8H2v11h5.2c2 0 3.8-1 3.8-3.2 0-1.4-.7-2.5-1.8-2.9ZM4.3 8.3h2.3c.9 0 1.6.3 1.6 1.2 0 .9-.6 1.3-1.5 1.3H4.3V8.3Zm2.5 7.4H4.3v-3h2.6c1 0 1.7.4 1.7 1.5s-.8 1.5-1.8 1.5ZM19.6 7.2h-4.9V8.5h4.9V7.2ZM22 13.7c0-2.4-1.4-4.4-4-4.4-2.5 0-4.2 1.9-4.2 4.3 0 2.6 1.6 4.3 4.2 4.3 2 0 3.3-.9 3.9-2.8h-2c-.2.7-1.1 1-1.8 1-1.3 0-2-.8-2-2.1H22v-.3Zm-5.9-.9c.1-1 .8-1.7 1.8-1.7 1.1 0 1.6.7 1.7 1.7h-3.5Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div><h3>Menu</h3><nav class="footer__links" aria-label="Footer"><a href="#portfolio">Works</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a></nav></div>
+        <div><h3>Legal</h3><nav class="footer__links footer__links--stack" aria-label="Legal"><a href="https://reconnectstudio.framer.website/terms" target="_blank" rel="noopener">Terms of service</a><a href="https://reconnectstudio.framer.website/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></nav></div>
+        <p class="footer__copy">© 2026 Reconnect Studio</p>
+      </div>
+    </div>
+    <svg class="footer__mark" viewBox="0 0 182 45" aria-hidden="true"><use href="#logo" /></svg>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
