@@ -1,6 +1,133 @@
 {
-  "_readme": "Case study content. Only facts from the client work itself, Behance write-ups, or Elijah. A project is built and linked only when published is true. Empty sections (challenge, decisions, outcome, notes, testimonial) are left out of the page automatically.",
+  "_readme": "Case study content. Only facts from the client work itself, Behance write-ups, or Elijah. A project is built and linked only when published is true. Empty sections (challenge, decisions, outcome, notes, testimonial) are left out of the page automatically. group = Works page filter.",
   "projects": [
+    {
+      "slug": "aubelan",
+      "published": true,
+      "group": "Brand Identity",
+      "year": 2026,
+      "behance": "https://www.behance.net/gallery/256790219/AUBELAN-Modern-Architecture-Construction-Identity",
+      "title": "AUBELAN Brand Identity",
+      "client": "AUBELAN",
+      "summary": "A restrained, architectural identity for a firm working across architecture, interiors and construction.",
+      "category": "Architecture & Construction",
+      "type": "Brand Identity",
+      "date": "October 2026",
+      "role": "Identity & Art Direction",
+      "timeline": "",
+      "services": [
+        "Brand Identity",
+        "Art Direction"
+      ],
+      "tools": [],
+      "live_url": "",
+      "cover": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/0a442e256790219.6ac6742b5c5bf.png",
+      "cover_alt": "AUBELAN brand identity",
+      "overview": [
+        "AUBELAN works across architecture, interiors and construction. It needed a visual identity that matched the quality and ambition of that work."
+      ],
+      "challenge": [
+        "The brief was to create something premium and distinctive without leaning on the visual clichés the industry usually relies on."
+      ],
+      "scope_title": "Our approach",
+      "scope": [
+        {
+          "title": "Structure and proportion",
+          "text": "The identity is built on structure, proportion, typography and restraint, exploring how much can be communicated by doing less."
+        },
+        {
+          "title": "An adaptable system",
+          "text": "A clean, architectural direction that stays confident across different touchpoints."
+        }
+      ],
+      "decisions": [],
+      "outcome": [
+        "A more refined brand presence that communicates precision, credibility and permanence, and positions AUBELAN for a more international audience."
+      ],
+      "notes": [],
+      "gallery": [
+        "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/222b15256790219.6ac6742b60ee0.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/bf6b4c256790219.6ac6742b5e5da.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d6f5f7256790219.6ac6742b60499.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/13a73b256790219.6ac6742b5d5b2.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/570096256790219.6ac6742b5fc7c.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/7d4ec5256790219.6ac6742b5ed66.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/82312f256790219.6ac6742b616ff.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3623de256790219.6ac6742b5f530.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/a92653256790219.6ac6742b5dd9b.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3b4d15256790219.6ac6742b5ce20.png"
+      ],
+      "testimonial": null
+    },
+    {
+      "slug": "artistry-london",
+      "published": true,
+      "group": "Brand Identity",
+      "year": 2026,
+      "behance": "https://www.behance.net/gallery/254353549/Artistry-London-Brand-Identity-Design",
+      "title": "Artistry London Brand Identity",
+      "client": "Artistry London",
+      "summary": "A flexible visual identity for Artistry London, from the logo to custom iconography, typography, colour and imagery.",
+      "category": "Creative Clinic",
+      "type": "Brand Identity",
+      "date": "August 2026",
+      "role": "",
+      "timeline": "",
+      "services": [
+        "Logo Design",
+        "Brand Identity",
+        "Iconography"
+      ],
+      "tools": [],
+      "live_url": "",
+      "cover": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/413a3d254353549.6a818a837a9e4.png",
+      "cover_alt": "Artistry London brand identity",
+      "overview": [
+        "For Artistry, the identity was approached as more than a logo: a distinctive visual system that captures the brand's creative spirit while staying refined, flexible and recognisable."
+      ],
+      "challenge": [],
+      "scope_title": "What we delivered",
+      "scope": [
+        {
+          "title": "Logo",
+          "text": "A carefully considered mark built around simplicity, proportion and character."
+        },
+        {
+          "title": "Visual language",
+          "text": "Custom iconography, typography, colour, graphic elements and imagery that extend the logo into a full system."
+        },
+        {
+          "title": "Built to evolve",
+          "text": "Each element works on its own and as part of one cohesive identity across digital and physical touchpoints."
+        }
+      ],
+      "decisions": [],
+      "outcome": [],
+      "notes": [],
+      "gallery": [
+        "https://mir-s3-cdn-cf.behance.net/project_modules/source/8b153e254353549.6a818a837bfc7.gif",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/196dbe254353549.6a818a837e6d8.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/1fe46c254353549.6a818a837b13d.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/387588254353549.6a818a8383dab.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f0a7ce254353549.6a818a83819a2.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/522dd3254353549.6a818a837fcdf.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6964be254353549.6a818a837c792.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c48019254353549.6a818a837dee6.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/12a637254353549.6a818a83811bb.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/4c51b3254353549.6a818a837f5d9.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/9da655254353549.6a818a83836fc.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/132143254353549.6a818a83820c0.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d7f45e254353549.6a818a837b823.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c6b163254353549.6a818a837eea5.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/801fa4254353549.6a818a8380423.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/3e22ff254353549.6a818a837d610.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/686ff7254353549.6a818a837cec1.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/916829254353549.6a818a838306a.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/a56873254353549.6a818a8380b10.png",
+        "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/151298254353549.6a818a838294f.png"
+      ],
+      "testimonial": null
+    },
     {
       "slug": "shightvault",
       "published": true,
@@ -12,20 +139,40 @@
       "date": "June 2025",
       "role": "",
       "timeline": "",
-      "services": ["Web Design", "Framer Development", "Shopify Integration"],
-      "tools": ["Figma", "Framer", "Shopify"],
+      "services": [
+        "Web Design",
+        "Framer Development",
+        "Shopify Integration"
+      ],
+      "tools": [
+        "Figma",
+        "Framer",
+        "Shopify"
+      ],
       "live_url": "https://shightvault.com",
-      "cover": "https://framerusercontent.com/images/nMYZjZmMT8xc78TnUK8Yx64ooI.gif",
+      "cover": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/b7ed13227551087.69424a1445f54.png",
       "cover_alt": "Shightvault website showing the women's apparel collection",
       "overview": [
         "Shightvault is an activewear brand that makes functional, comfortable apparel for a range of activities. The brand needed a website that could showcase its products and give customers a clearer picture of who Shightvault is."
       ],
       "scope_title": "What we delivered",
       "scope": [
-        {"title": "Responsive, high-performance build", "text": "A fully responsive e-commerce website developed in Framer using performance best practices."},
-        {"title": "Considered motion", "text": "Animations and interactions used to make browsing the collection feel smooth and premium."},
-        {"title": "Shopify store integration", "text": "The Frameship plugin connects the brand's Shopify inventory to Framer, so products stay in sync in real time."},
-        {"title": "Customer accounts", "text": "Sign-up and log-in built with FramerAuth, so shoppers can save items to a favourites list."}
+        {
+          "title": "Responsive, high-performance build",
+          "text": "A fully responsive e-commerce website developed in Framer using performance best practices."
+        },
+        {
+          "title": "Considered motion",
+          "text": "Animations and interactions used to make browsing the collection feel smooth and premium."
+        },
+        {
+          "title": "Shopify store integration",
+          "text": "The Frameship plugin connects the brand's Shopify inventory to Framer, so products stay in sync in real time."
+        },
+        {
+          "title": "Customer accounts",
+          "text": "Sign-up and log-in built with FramerAuth, so shoppers can save items to a favourites list."
+        }
       ],
       "challenge": [],
       "decisions": [],
@@ -45,7 +192,10 @@
         "name": "Godwin Otu",
         "role": "Marketing Director, Shightvault",
         "avatar": "https://framerusercontent.com/images/EUYmAzBD9RnHC9NVjSR6i1lMJWg.png"
-      }
+      },
+      "group": "Website",
+      "year": 2025,
+      "behance": "https://www.behance.net/gallery/227551087/SHIGHTVAULT-E-commerce-Framer-Website"
     },
     {
       "slug": "see2ru-therapy",
@@ -58,7 +208,11 @@
       "date": "May 2026",
       "role": "",
       "timeline": "",
-      "services": ["Logo Design", "Brand Identity", "Brand Strategy"],
+      "services": [
+        "Logo Design",
+        "Brand Identity",
+        "Brand Strategy"
+      ],
       "tools": [],
       "live_url": "",
       "cover": "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/803383249540501.6a0a41c7e7993.png",
@@ -69,17 +223,32 @@
       ],
       "scope_title": "What we delivered",
       "scope": [
-        {"title": "Monogram and logo suite", "text": "A custom S + T monogram with primary and icon-only versions."},
-        {"title": "Experiential identity system", "text": "One visual language applied across the environment, menu design, uniforms, glassware and signage."}
+        {
+          "title": "Monogram and logo suite",
+          "text": "A custom S + T monogram with primary and icon-only versions."
+        },
+        {
+          "title": "Experiential identity system",
+          "text": "One visual language applied across the environment, menu design, uniforms, glassware and signage."
+        }
       ],
       "challenge": [],
       "decisions": [],
       "outcome": [],
       "notes_title": "Inside the mark",
       "notes": [
-        {"title": "S for See", "text": "Experience, atmosphere and visual culture."},
-        {"title": "T for Therapy", "text": "Restoration, comfort and emotional escape."},
-        {"title": "Symbolic details", "text": "A refined wine-glass silhouette, fluid movement details and a sparkle accent give the emblem a premium, timeless feel that is instantly recognisable."}
+        {
+          "title": "S for See",
+          "text": "Experience, atmosphere and visual culture."
+        },
+        {
+          "title": "T for Therapy",
+          "text": "Restoration, comfort and emotional escape."
+        },
+        {
+          "title": "Symbolic details",
+          "text": "A refined wine-glass silhouette, fluid movement details and a sparkle accent give the emblem a premium, timeless feel that is instantly recognisable."
+        }
       ],
       "gallery": [
         "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/8caac9249540501.6a0a41c7e442a.png",
@@ -98,7 +267,10 @@
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/5087ce249540501.6a0a41c7e6274.png",
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/f3be36249540501.6a0a41c7e561e.png"
       ],
-      "testimonial": null
+      "testimonial": null,
+      "group": "Brand Identity",
+      "year": 2026,
+      "behance": "https://www.behance.net/gallery/249540501/See2ru-Lounge-Brand-Identity-Refresh"
     },
     {
       "slug": "olilifood",
@@ -111,7 +283,11 @@
       "date": "February 2025",
       "role": "",
       "timeline": "",
-      "services": ["Branding", "Visual Design", "Art Direction"],
+      "services": [
+        "Branding",
+        "Visual Design",
+        "Art Direction"
+      ],
       "tools": [],
       "live_url": "",
       "cover": "https://framerusercontent.com/images/phUOYadSAbDnAPtGVhcECa8PBA.png",
@@ -121,8 +297,14 @@
       ],
       "scope_title": "What we delivered",
       "scope": [
-        {"title": "Social media campaign visuals", "text": "A consistent set of posts for promotions, seasonal moments and restaurant features."},
-        {"title": "Promotional flyers", "text": "Flyers that point people to download the app and order."}
+        {
+          "title": "Social media campaign visuals",
+          "text": "A consistent set of posts for promotions, seasonal moments and restaurant features."
+        },
+        {
+          "title": "Promotional flyers",
+          "text": "Flyers that point people to download the app and order."
+        }
       ],
       "challenge": [],
       "decisions": [],
@@ -153,7 +335,10 @@
         "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/201cda219305211.67af8ec3f21c0.png",
         "https://mir-s3-cdn-cf.behance.net/project_modules/hd_webp/488084219305211.67af8ec3f3e7b.png"
       ],
-      "testimonial": null
+      "testimonial": null,
+      "group": "Social & Visual",
+      "year": 2025,
+      "behance": "https://www.behance.net/gallery/219305211/OliliFood-Social-Media-Branding-Flyer-Designs"
     },
     {
       "slug": "minutesmed",
@@ -166,7 +351,11 @@
       "date": "January 2026",
       "role": "",
       "timeline": "",
-      "services": ["Mobile App", "UI/UX Design", "User Experience"],
+      "services": [
+        "Mobile App",
+        "UI/UX Design",
+        "User Experience"
+      ],
       "tools": [],
       "live_url": "",
       "cover": "https://framerusercontent.com/images/SHWbR3HbR58AB9kqX0nmDvK14A8.jpg",
@@ -177,8 +366,13 @@
       "decisions": [],
       "outcome": [],
       "notes": [],
-      "gallery": ["https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/77b6a9241983029.6963f413b1524.png"],
-      "testimonial": null
+      "gallery": [
+        "https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/77b6a9241983029.6963f413b1524.png"
+      ],
+      "testimonial": null,
+      "group": "Mobile App",
+      "year": 2026,
+      "behance": "https://www.behance.net/gallery/241983029/MinutesMed-Medical-App"
     },
     {
       "slug": "copytide",
@@ -191,8 +385,13 @@
       "date": "",
       "role": "",
       "timeline": "",
-      "services": ["Framer Development", "UI/UX Design"],
-      "tools": ["Framer"],
+      "services": [
+        "Framer Development",
+        "UI/UX Design"
+      ],
+      "tools": [
+        "Framer"
+      ],
       "live_url": "",
       "cover": "https://framerusercontent.com/images/sXZNKLCpLaD4OVce1s9npaZ5RlA.png",
       "cover_alt": "Copytide website",
@@ -203,7 +402,10 @@
       "outcome": [],
       "notes": [],
       "gallery": [],
-      "testimonial": null
+      "testimonial": null,
+      "group": "Website",
+      "year": null,
+      "behance": ""
     },
     {
       "slug": "career-focus-area",
@@ -216,7 +418,11 @@
       "date": "",
       "role": "",
       "timeline": "",
-      "services": ["Brand Design", "Branding", "Logo Design"],
+      "services": [
+        "Brand Design",
+        "Branding",
+        "Logo Design"
+      ],
       "tools": [],
       "live_url": "https://careerfocusarea.com",
       "cover": "https://framerusercontent.com/images/ds8dW4FTUQIRJHSZuyYxgKbrgs.png",
@@ -228,7 +434,10 @@
       "outcome": [],
       "notes": [],
       "gallery": [],
-      "testimonial": null
+      "testimonial": null,
+      "group": "Brand Identity",
+      "year": null,
+      "behance": ""
     }
   ]
 }

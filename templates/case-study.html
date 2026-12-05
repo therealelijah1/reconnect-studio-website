@@ -5,19 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ p.title }} — Case Study | Reconnect Studio</title>
   <meta name="description" content="{{ p.summary }}" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://studioreconnect.com/{{ p.slug }}" />
   <meta property="og:title" content="{{ p.title }} — Reconnect Studio" />
   <meta property="og:description" content="{{ p.summary }}" />
-  <meta property="og:image" content="{{ p.cover }}" />
+  <meta property="og:image" content="{{ p.cover | img(1400) }}" />
+  <meta property="og:site_name" content="Reconnect Studio" />
   <meta property="og:url" content="https://studioreconnect.com/{{ p.slug }}" />
   <meta property="og:type" content="article" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#121210" />
   <link rel="icon" href="https://framerusercontent.com/images/2nPA6o4Shs7ROQoJKMWu8PVpsgo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Mona+Sans:wght@300..800&display=swap" rel="stylesheet" />
+{{ fonts }}
   <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">{{ schema }}</script>
 </head>
 <body class="page-case">
 {{ shared.logo }}
@@ -27,7 +28,7 @@
   <main id="main" class="case">
     <div class="container">
       <div class="case-bar">
-        <a class="case-bar__back" href="/#portfolio"><span aria-hidden="true">←</span> Back to work</a>
+        <a class="case-bar__back" href="/work"><span aria-hidden="true">←</span> All work</a>
         <div class="case-bar__actions">
           <button class="case-bar__share" type="button" data-copy-link aria-live="polite">Copy link</button>
           {% if p.live_url %}<a class="btn btn--light btn--small" href="{{ p.live_url }}" target="_blank" rel="noopener">View live site ↗</a>{% endif %}
@@ -42,7 +43,7 @@
     </div>
 
     <figure class="case-cover container">
-      <img src="{{ p.cover }}" alt="{{ p.cover_alt }}" fetchpriority="high" />
+      <img src="{{ p.cover | img(1400) }}" alt="{{ p.cover_alt }}" fetchpriority="high" decoding="async" />
     </figure>
 
     <div class="container">
@@ -119,7 +120,7 @@
     <section class="case-gallery container" id="work" aria-label="The work">
       <h2 class="case-gallery__title">The work</h2>
       {% for img in p.gallery %}
-      <figure class="case-gallery__item"><img src="{{ img }}" alt="{{ p.title }} — image {{ loop.index }}" loading="lazy" decoding="async" /></figure>
+      <figure class="case-gallery__item"><img src="{{ img | img(1400) }}" alt="{{ p.title }} — image {{ loop.index }}" loading="lazy" decoding="async" /></figure>
       {% endfor %}
     </section>
     {% endif %}
@@ -150,11 +151,11 @@
 
     {% if others %}
     <section class="container case-more" aria-labelledby="more-title">
-      <h2 class="h2 h2--left" id="more-title">More work</h2>
+      <div class="case-more__head"><h2 class="h2 h2--left" id="more-title">More work</h2><a class="btn btn--light btn--small" href="/work">View all work</a></div>
       <div class="case-more__grid">
         {% for o in others %}
         <a class="work" href="/{{ o.slug }}">
-          <div class="work__media case-more__media"><img src="{{ o.cover }}" alt="{{ o.cover_alt }}" loading="lazy" /></div>
+          <div class="work__media case-more__media"><img src="{{ o.cover | img(1024) }}" alt="{{ o.cover_alt }}" loading="lazy" decoding="async" /></div>
           <div class="work__info"><h3>{{ o.title }}</h3><p>{{ o.services | join(', ') }}</p></div>
         </a>
         {% endfor %}

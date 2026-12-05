@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selected Work — Websites, Brand Identity & Product Design | Reconnect Studio</title>
+  <meta name="description" content="Case studies from Reconnect Studio: e-commerce and marketing websites, brand identities, mobile app design and social visuals for growing businesses." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://studioreconnect.com/work" />
+  <meta property="og:title" content="Selected Work — Reconnect Studio" />
+  <meta property="og:description" content="Websites, brand identities and product design for growing businesses." />
+  <meta property="og:image" content="{{ projects[0].cover | img(1400) }}" />
+  <meta property="og:url" content="https://studioreconnect.com/work" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Reconnect Studio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#121210" />
+  <link rel="icon" href="https://framerusercontent.com/images/2nPA6o4Shs7ROQoJKMWu8PVpsgo.png" />
+{{ fonts }}
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">{{ schema }}</script>
+</head>
+<body class="page-work">
+{{ shared.logo }}
+  <a class="skip-link" href="#main">Skip to content</a>
+{{ shared.nav }}
+
+  <main id="main" class="case">
+    <div class="container">
+      <header class="work-head">
+        <p class="pill"><span class="pill__dot pill__dot--live"></span>{{ projects | length }} projects</p>
+        <h1 class="case-head__title">Selected Work</h1>
+        <p class="case-head__summary">Websites, brand identities and product design for founders and growing businesses. Open a project to see the thinking behind it.</p>
+      </header>
+
+      <div class="tabs work-filters" role="group" aria-label="Filter projects">
+        <button class="tab is-active" type="button" data-filter="all" aria-pressed="true">All <span class="tab__count">{{ projects | length }}</span></button>
+        {% for g, n in groups %}<button class="tab" type="button" data-filter="{{ g | slug }}" aria-pressed="false">{{ g }} <span class="tab__count">{{ n }}</span></button>{% endfor %}
+      </div>
+
+      <ul class="work-grid" data-work-grid>
+        {% for p in projects %}
+        {% set href = ('/' ~ p.slug) if p.published else (p.behance or '') %}
+        <li class="work-grid__item" data-group="{{ p.group | slug }}">
+          {% if href %}<a class="work work-card" href="{{ href }}"{% if not p.published %} target="_blank" rel="noopener"{% endif %}>{% else %}<div class="work work-card">{% endif %}
+            <div class="work__media work-card__media"><img src="{{ p.cover | img(1024) }}" alt="{{ p.cover_alt }}" loading="{{ 'eager' if loop.index <= 2 else 'lazy' }}" decoding="async" /></div>
+            <div class="work__info work-card__info">
+              <p class="work-card__meta">{{ p.group }}{% if p.year %} · {{ p.year }}{% endif %}</p>
+              <h2>{{ p.title }}</h2>
+              <p>{{ p.summary }}</p>
+              <span class="work-card__cta">{% if p.published %}Read case study →{% elif p.behance %}View on Behance ↗{% else %}Case study coming soon{% endif %}</span>
+            </div>
+          {% if href %}</a>{% else %}</div>{% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <section class="container case-cta" style="padding-top: clamp(56px, 8vw, 96px)">
+      <div class="cta-card case-cta__card">
+        <h2>Have a project in mind?</h2>
+        <p>Tell us what you're building and what outcome matters most. We'll reply within one working day.</p>
+        <div class="case-cta__actions">
+          <a class="btn btn--light" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener"><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Book A Call</a>
+          <a class="btn btn--dark" href="/#contact"><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Send A Message</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+{{ shared.footer }}
+  <script src="/main.js" defer></script>
+</body>
+</html>

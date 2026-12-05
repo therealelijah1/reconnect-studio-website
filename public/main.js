@@ -201,3 +201,25 @@
     byId.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
   }
 })();
+
+/* ---------- Works page filters ---------- */
+(() => {
+  const grid = document.querySelector("[data-work-grid]");
+  if (!grid) return;
+  const buttons = [...document.querySelectorAll("[data-filter]")];
+  const items = [...grid.children];
+  const apply = (filter) => {
+    buttons.forEach((b) => {
+      const on = b.dataset.filter === filter;
+      b.classList.toggle("is-active", on);
+      b.setAttribute("aria-pressed", String(on));
+    });
+    items.forEach((li) => { li.hidden = filter !== "all" && li.dataset.group !== filter; });
+  };
+  buttons.forEach((b) => b.addEventListener("click", () => {
+    apply(b.dataset.filter);
+    history.replaceState(null, "", b.dataset.filter === "all" ? location.pathname : `#${b.dataset.filter}`);
+  }));
+  const fromHash = location.hash.slice(1);
+  if (fromHash && buttons.some((b) => b.dataset.filter === fromHash)) apply(fromHash);
+})();
