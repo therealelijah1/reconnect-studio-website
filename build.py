@@ -1,11 +1,12 @@
 """Build the site.
 
 1. Renders a case study page for every published project in content/projects.json
-   into public/work/<slug>/index.html, reusing the logo, nav and footer from
+   into public/<slug>.html (served at studioreconnect.com/<slug>), reusing the logo, nav and footer from
    public/index.html (the blocks between <!-- SHARED:x --> markers).
-2. Writes dist/: a copy of every page with the CSS and JS inlined. Upload dist/
-   through the Cloudflare dashboard, which serves separate .css/.js uploads
-   without content types.
+2. Writes dist/: a flat copy of every page with the CSS and JS inlined, for
+   upload through the Cloudflare dashboard (its uploader drops folder paths and
+   serves separate .css/.js files without content types). Cloudflare serves
+   /<slug> from <slug>.html automatically.
 
 Run: python3 build.py
 """
@@ -56,20 +57,20 @@ def build_case_studies() -> list:
     env.globals["shared"] = {k: Markup(v) for k, v in shared.items()}
     tpl = env.get_template("case-study.html")
 
-    # Remove pages for projects that were unpublished.
-    work_dir = PUBLIC / "work"
-    if work_dir.exists():
-        shutil.rmtree(work_dir)
+    # Remove pages for projects that are no longer published.
+    slugs = {p["slug"] for p in data}
+    for old in PUBLIC.glob("*.html"):
+        if old.stem in slugs:
+            old.unlink()
 
     for i, p in enumerate(published):
         others = [published[(i + k) % len(published)] for k in range(1, len(published))][:3]
         p.setdefault("scope_title", "")
         p.setdefault("notes_title", "")
         html = tpl.render(p=p, sections=sections_for(p), others=others)
-        out = work_dir / p["slug"] / "index.html"
-        out.parent.mkdir(parents=True, exist_ok=True)
+        out = PUBLIC / f"{p['slug']}.html"
         out.write_text(html)
-        print(f"case study: /work/{p['slug']}")
+        print(f"case study: /{p['slug']}")
     return published
 
 
