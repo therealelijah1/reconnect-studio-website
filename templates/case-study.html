@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ p.title }} — Case Study | Reconnect Studio</title>
+  <meta name="description" content="{{ p.summary }}" />
+  <link rel="canonical" href="https://studioreconnect.com/work/{{ p.slug }}" />
+  <meta property="og:title" content="{{ p.title }} — Reconnect Studio" />
+  <meta property="og:description" content="{{ p.summary }}" />
+  <meta property="og:image" content="{{ p.cover }}" />
+  <meta property="og:url" content="https://studioreconnect.com/work/{{ p.slug }}" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#121210" />
+  <link rel="icon" href="https://framerusercontent.com/images/2nPA6o4Shs7ROQoJKMWu8PVpsgo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Mona+Sans:wght@300..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="page-case">
+{{ shared.logo }}
+  <a class="skip-link" href="#main">Skip to content</a>
+{{ shared.nav }}
+
+  <main id="main" class="case">
+    <div class="container">
+      <div class="case-bar">
+        <a class="case-bar__back" href="/#portfolio"><span aria-hidden="true">←</span> Back to work</a>
+        <div class="case-bar__actions">
+          <button class="case-bar__share" type="button" data-copy-link aria-live="polite">Copy link</button>
+          {% if p.live_url %}<a class="btn btn--light btn--small" href="{{ p.live_url }}" target="_blank" rel="noopener">View live site ↗</a>{% endif %}
+        </div>
+      </div>
+
+      <header class="case-head">
+        <p class="case-head__meta">{{ [p.date, p.category, p.type] | select | join(' · ') }}</p>
+        <h1 class="case-head__title">{{ p.title }}</h1>
+        <p class="case-head__summary">{{ p.summary }}</p>
+      </header>
+    </div>
+
+    <figure class="case-cover container">
+      <img src="{{ p.cover }}" alt="{{ p.cover_alt }}" fetchpriority="high" />
+    </figure>
+
+    <div class="container">
+      <dl class="case-facts">
+        <div><dt>Client</dt><dd>{{ p.client }}</dd></div>
+        {% if p.date %}<div><dt>Date</dt><dd>{{ p.date }}</dd></div>{% endif %}
+        <div><dt>Services</dt><dd>{{ p.services | join(', ') }}</dd></div>
+        {% if p.role %}<div><dt>Role</dt><dd>{{ p.role }}</dd></div>{% endif %}
+        {% if p.timeline %}<div><dt>Timeline</dt><dd>{{ p.timeline }}</dd></div>{% endif %}
+        {% if p.tools %}<div><dt>Tools</dt><dd>{{ p.tools | join(', ') }}</dd></div>{% endif %}
+      </dl>
+
+      <div class="case-layout">
+        <nav class="case-toc" aria-label="Jump to section">
+          <p class="case-toc__label">Jump to section</p>
+          <ol>
+            {% for s in sections %}<li><a href="#{{ s.id }}">{{ s.label }}</a></li>{% endfor %}
+          </ol>
+        </nav>
+
+        <div class="case-body">
+          {% if p.overview %}
+          <section class="case-section" id="overview">
+            <h2>Overview</h2>
+            {% for para in p.overview %}<p>{{ para }}</p>{% endfor %}
+          </section>
+          {% endif %}
+
+          {% if p.challenge %}
+          <section class="case-section" id="challenge">
+            <h2>The challenge</h2>
+            {% for para in p.challenge %}<p>{{ para }}</p>{% endfor %}
+          </section>
+          {% endif %}
+
+          {% if p.scope %}
+          <section class="case-section" id="scope">
+            <h2>{{ p.scope_title or 'What we delivered' }}</h2>
+            <ul class="case-list">
+              {% for item in p.scope %}<li><strong>{{ item.title }}</strong><span>{{ item.text }}</span></li>{% endfor %}
+            </ul>
+          </section>
+          {% endif %}
+
+          {% if p.decisions %}
+          <section class="case-section" id="process">
+            <h2>Process: what we decided, and why</h2>
+            <ol class="case-decisions">
+              {% for d in p.decisions %}<li><h3>{{ d.title }}</h3><p>{{ d.text }}</p></li>{% endfor %}
+            </ol>
+          </section>
+          {% endif %}
+
+          {% if p.notes %}
+          <section class="case-section" id="notes">
+            <h2>{{ p.notes_title or 'Design notes' }}</h2>
+            <ul class="case-list">
+              {% for n in p.notes %}<li><strong>{{ n.title }}</strong><span>{{ n.text }}</span></li>{% endfor %}
+            </ul>
+          </section>
+          {% endif %}
+
+          {% if p.outcome %}
+          <section class="case-section" id="outcome">
+            <h2>The outcome</h2>
+            {% for para in p.outcome %}<p>{{ para }}</p>{% endfor %}
+          </section>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+
+    {% if p.gallery %}
+    <section class="case-gallery container" id="work" aria-label="The work">
+      <h2 class="case-gallery__title">The work</h2>
+      {% for img in p.gallery %}
+      <figure class="case-gallery__item"><img src="{{ img }}" alt="{{ p.title }} — image {{ loop.index }}" loading="lazy" decoding="async" /></figure>
+      {% endfor %}
+    </section>
+    {% endif %}
+
+    {% if p.testimonial %}
+    <section class="container case-quote-wrap">
+      <figure class="card quote quote--featured case-quote">
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <blockquote>{{ p.testimonial.quote }}</blockquote>
+        <figcaption>
+          {% if p.testimonial.avatar %}<img src="{{ p.testimonial.avatar }}" alt="" width="38" height="38" loading="lazy" />{% endif %}
+          <span><strong>{{ p.testimonial.name }}</strong><small>{{ p.testimonial.role }}</small></span>
+        </figcaption>
+      </figure>
+    </section>
+    {% endif %}
+
+    <section class="container case-cta">
+      <div class="cta-card case-cta__card">
+        <h2>Building something that needs to earn trust fast?</h2>
+        <p>Tell us what you're building and where it needs to go next. We'll help shape the right next step.</p>
+        <div class="case-cta__actions">
+          <a class="btn btn--light" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener"><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Book A Call</a>
+          <a class="btn btn--dark" href="/#contact"><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Send A Message</a>
+        </div>
+      </div>
+    </section>
+
+    {% if others %}
+    <section class="container case-more" aria-labelledby="more-title">
+      <h2 class="h2 h2--left" id="more-title">More work</h2>
+      <div class="case-more__grid">
+        {% for o in others %}
+        <a class="work" href="/work/{{ o.slug }}">
+          <div class="work__media case-more__media"><img src="{{ o.cover }}" alt="{{ o.cover_alt }}" loading="lazy" /></div>
+          <div class="work__info"><h3>{{ o.title }}</h3><p>{{ o.services | join(', ') }}</p></div>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  </main>
+
+{{ shared.footer }}
+  <script src="/main.js" defer></script>
+</body>
+</html>

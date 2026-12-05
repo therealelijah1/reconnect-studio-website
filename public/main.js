@@ -172,3 +172,32 @@
     });
   }
 })();
+
+/* ---------- Case study pages: copy link + active section in the contents list ---------- */
+(() => {
+  const copyBtn = document.querySelector("[data-copy-link]");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href.split("#")[0]);
+        copyBtn.textContent = "Link copied";
+      } catch {
+        copyBtn.textContent = "Copy failed";
+      }
+      setTimeout(() => (copyBtn.textContent = "Copy link"), 1800);
+    });
+  }
+
+  const tocLinks = [...document.querySelectorAll(".case-toc a")];
+  if (tocLinks.length && "IntersectionObserver" in window) {
+    const byId = new Map(tocLinks.map((a) => [a.getAttribute("href").slice(1), a]));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        tocLinks.forEach((a) => a.classList.remove("is-active"));
+        byId.get(e.target.id)?.classList.add("is-active");
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    byId.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+  }
+})();

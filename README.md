@@ -11,6 +11,9 @@ The live site at **studioreconnect.com**. A hand-coded rebuild of the original F
 | `public/styles.css` | Design tokens (colours, type, spacing) at the top, then one block per section |
 | `public/main.js` | Nav, mobile menu, marquees, stats counter, service tabs, contact form |
 | `wrangler.jsonc` | Cloudflare Worker config that serves `public/` |
+| `content/projects.json` | Case study content. Set `published: true` to build and link a project |
+| `templates/case-study.html` | Case study page template (sections with no content are left out) |
+| `build.py` | Builds `public/work/<slug>/` pages and the `dist/` upload bundle |
 | `docs/` | Voice and sitemap notes |
 
 ## Publishing
@@ -19,7 +22,7 @@ The site is the Cloudflare Worker **reconnect-studio-website**, attached to `stu
 and `www.studioreconnect.com`.
 
 **Today:** run `python3 build.py`, then in Cloudflare open Workers & Pages → reconnect-studio-website →
-New deployment, and upload `dist/index.html`. (The bundle inlines the CSS and JS, because the dashboard
+New deployment, and upload the `dist/` folder. (The bundle inlines the CSS and JS, because the dashboard
 uploader serves separate .css/.js files without content types.)
 
 **Automatic option:** `.github/workflows/deploy.yml` deploys `public/` on every push to `main` once the

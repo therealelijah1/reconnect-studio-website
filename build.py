@@ -1,20 +1,94 @@
-"""Bundle public/ into a single dist/index.html (CSS and JS inlined).
+"""Build the site.
 
-Used for uploads through the Cloudflare dashboard, which serves uploaded
-.css/.js files without content types. Run: python3 build.py
+1. Renders a case study page for every published project in content/projects.json
+   into public/work/<slug>/index.html, reusing the logo, nav and footer from
+   public/index.html (the blocks between <!-- SHARED:x --> markers).
+2. Writes dist/: a copy of every page with the CSS and JS inlined. Upload dist/
+   through the Cloudflare dashboard, which serves separate .css/.js uploads
+   without content types.
+
+Run: python3 build.py
 """
+import json
+import re
+import shutil
 from pathlib import Path
 
-root = Path(__file__).parent
-html = (root / "public/index.html").read_text()
-css = (root / "public/styles.css").read_text()
-js = (root / "public/main.js").read_text()
+from jinja2 import Environment, FileSystemLoader, StrictUndefined
+from markupsafe import Markup
 
-html = html.replace('<link rel="stylesheet" href="styles.css" />', f"<style>\n{css}\n</style>")
-html = html.replace('<script src="main.js" defer></script>', f"<script>\n{js}\n</script>")
-assert "<style>" in html and "<script>\n" in html, "placeholders not found"
+ROOT = Path(__file__).parent
+PUBLIC = ROOT / "public"
+DIST = ROOT / "dist"
 
-out = root / "dist/index.html"
-out.parent.mkdir(exist_ok=True)
-out.write_text(html)
-print(f"wrote {out} ({len(html):,} bytes)")
+
+def shared_block(html: str, name: str) -> str:
+    m = re.search(rf"<!-- SHARED:{name} -->(.*?)<!-- /SHARED:{name} -->", html, re.S)
+    if not m:
+        raise SystemExit(f"missing SHARED:{name} block in public/index.html")
+    block = m.group(1)
+    # On sub-pages, in-page links must point back to the home page.
+    block = block.replace('href="#top"', 'href="/"')
+    block = re.sub(r'(<a\b[^>]*?\bhref=")#(?!main)', r'\1/#', block)
+    return block
+
+
+def sections_for(p: dict) -> list:
+    order = [
+        ("overview", "Overview", p.get("overview")),
+        ("challenge", "The challenge", p.get("challenge")),
+        ("scope", p.get("scope_title") or "What we delivered", p.get("scope")),
+        ("process", "Process & decisions", p.get("decisions")),
+        ("notes", p.get("notes_title") or "Design notes", p.get("notes")),
+        ("outcome", "The outcome", p.get("outcome")),
+        ("work", "The work", p.get("gallery")),
+    ]
+    return [{"id": i, "label": label} for i, label, content in order if content]
+
+
+def build_case_studies() -> list:
+    home = (PUBLIC / "index.html").read_text()
+    shared = {name: shared_block(home, name) for name in ("logo", "nav", "footer")}
+    data = json.loads((ROOT / "content/projects.json").read_text())["projects"]
+    published = [p for p in data if p.get("published")]
+
+    env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=True, undefined=StrictUndefined)
+    env.globals["shared"] = {k: Markup(v) for k, v in shared.items()}
+    tpl = env.get_template("case-study.html")
+
+    # Remove pages for projects that were unpublished.
+    work_dir = PUBLIC / "work"
+    if work_dir.exists():
+        shutil.rmtree(work_dir)
+
+    for i, p in enumerate(published):
+        others = [published[(i + k) % len(published)] for k in range(1, len(published))][:3]
+        p.setdefault("scope_title", "")
+        p.setdefault("notes_title", "")
+        html = tpl.render(p=p, sections=sections_for(p), others=others)
+        out = work_dir / p["slug"] / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(html)
+        print(f"case study: /work/{p['slug']}")
+    return published
+
+
+def build_dist() -> None:
+    css = (PUBLIC / "styles.css").read_text()
+    js = (PUBLIC / "main.js").read_text()
+    if DIST.exists():
+        shutil.rmtree(DIST)
+    for page in PUBLIC.rglob("*.html"):
+        html = page.read_text()
+        html = re.sub(r'<link rel="stylesheet" href="/?styles\.css" />', lambda _: f"<style>\n{css}\n</style>", html)
+        html = re.sub(r'<script src="/?main\.js" defer></script>', lambda _: f"<script>\n{js}\n</script>", html)
+        assert "<style>" in html and "site interactions" in html, f"inline failed for {page}"
+        out = DIST / page.relative_to(PUBLIC)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(html)
+    print(f"dist: {sum(1 for _ in DIST.rglob('*.html'))} pages")
+
+
+if __name__ == "__main__":
+    build_case_studies()
+    build_dist()

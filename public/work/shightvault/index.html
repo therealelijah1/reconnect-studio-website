@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shightvault E-commerce Website — Case Study | Reconnect Studio</title>
+  <meta name="description" content="A responsive e-commerce website for an activewear brand, built in Framer with live Shopify inventory and customer accounts." />
+  <link rel="canonical" href="https://studioreconnect.com/work/shightvault" />
+  <meta property="og:title" content="Shightvault E-commerce Website — Reconnect Studio" />
+  <meta property="og:description" content="A responsive e-commerce website for an activewear brand, built in Framer with live Shopify inventory and customer accounts." />
+  <meta property="og:image" content="https://framerusercontent.com/images/nMYZjZmMT8xc78TnUK8Yx64ooI.gif" />
+  <meta property="og:url" content="https://studioreconnect.com/work/shightvault" />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#121210" />
+  <link rel="icon" href="https://framerusercontent.com/images/2nPA6o4Shs7ROQoJKMWu8PVpsgo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Mona+Sans:wght@300..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="page-case">
+
+  <!-- Logo symbol, reused in the nav and footer. Colours come from CSS variables. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 182 45">
+      <g fill="var(--logo-letters, #fff)">
+        <path d="M177.116 29.751C175.329 29.751 173.996 29.325 173.116 28.473C172.237 27.621 171.797 26.26 171.797 24.389L171.797 11.698L167.692 11.698L167.692 7.467L171.797 7.467L171.797 1.184L177.033 .64L177.033 7.467L181.724 7.467L181.724 11.698L177.033 11.698L177.033 23.426C177.033 24.18 177.207 24.703 177.556 24.997C177.905 25.29 178.415 25.436 179.085 25.436L181.766 25.436L181.766 29.751Z"/>
+        <path d="M157.238 30.128C155.59 30.128 154.096 29.855 152.756 29.311C151.415 28.767 150.257 27.985 149.279 26.966C148.302 25.946 147.562 24.731 147.059 23.321C146.556 21.911 146.305 20.341 146.305 18.609C146.305 16.878 146.563 15.3 147.08 13.876C147.597 12.452 148.344 11.23 149.321 10.211C150.298 9.192 151.471 8.41 152.84 7.865C154.208 7.321 155.73 7.048 157.405 7.048C159.248 7.048 160.889 7.39 162.326 8.075C163.765 8.759 164.923 9.708 165.803 10.923C166.683 12.137 167.178 13.555 167.29 15.174L162.18 15.174C162.012 14.337 161.698 13.639 161.237 13.08C160.777 12.522 160.204 12.096 159.52 11.802C158.836 11.509 158.089 11.362 157.279 11.362C156.357 11.362 155.548 11.537 154.85 11.886C154.152 12.235 153.558 12.731 153.07 13.373C152.581 14.015 152.211 14.776 151.96 15.656C151.708 16.535 151.582 17.52 151.582 18.609C151.582 20.2 151.82 21.527 152.295 22.588C152.769 23.649 153.433 24.452 154.284 24.996C155.136 25.541 156.12 25.813 157.237 25.813C158.187 25.813 159.018 25.646 159.729 25.31C160.442 24.975 161.021 24.507 161.468 23.907C161.915 23.307 162.194 22.616 162.306 21.834L167.374 21.834C167.262 23.509 166.753 24.968 165.845 26.211C164.938 27.454 163.751 28.417 162.285 29.101C160.819 29.785 159.136 30.127 157.238 30.127Z"/>
+        <path d="M134.761 30.128C132.5 30.128 130.58 29.66 129.002 28.725C127.425 27.789 126.217 26.463 125.379 24.746C124.541 23.028 124.122 21.025 124.122 18.735C124.122 16.361 124.541 14.302 125.379 12.557C126.217 10.812 127.418 9.464 128.982 8.515C130.545 7.565 132.402 7.091 134.552 7.091C137.009 7.091 139.027 7.628 140.605 8.703C142.182 9.778 143.32 11.265 144.018 13.164C144.717 15.063 144.954 17.241 144.73 19.699L129.233 19.699C129.233 21.123 129.463 22.317 129.924 23.28C130.385 24.243 131.027 24.969 131.85 25.458C132.674 25.947 133.644 26.191 134.761 26.191C136.074 26.191 137.142 25.912 137.966 25.353C138.789 24.795 139.341 24.055 139.62 23.133L144.563 23.133C144.339 24.585 143.781 25.835 142.887 26.882C141.994 27.929 140.849 28.732 139.452 29.29C138.056 29.849 136.493 30.128 134.761 30.128ZM129.233 16.892L128.772 16.347L140.123 16.347L139.62 16.934C139.676 15.566 139.494 14.448 139.076 13.583C138.657 12.717 138.057 12.075 137.275 11.656C136.493 11.237 135.585 11.028 134.552 11.028C133.491 11.028 132.569 11.251 131.787 11.698C131.006 12.144 130.391 12.808 129.945 13.687C129.498 14.567 129.261 15.635 129.233 16.892Z"/>
+        <path d="M100.976 29.751L100.976 7.467L106.002 7.467L106.212 11.698L106.463 11.698C107.106 10.134 108.083 8.968 109.395 8.2C110.708 7.432 112.174 7.048 113.793 7.048C114.91 7.048 115.95 7.223 116.914 7.572C117.877 7.921 118.715 8.465 119.427 9.205C120.139 9.945 120.697 10.909 121.102 12.095C121.507 13.282 121.709 14.713 121.709 16.389L121.709 29.75L116.474 29.75L116.474 17.519C116.474 16.123 116.306 14.971 115.971 14.064C115.636 13.156 115.126 12.479 114.442 12.033C113.758 11.586 112.871 11.362 111.782 11.362C110.61 11.362 109.611 11.642 108.787 12.2C107.964 12.759 107.328 13.499 106.881 14.42C106.435 15.342 106.211 16.361 106.211 17.478L106.211 29.751Z"/>
+        <path d="M76.783 29.751L76.783 7.467L81.81 7.467L82.019 11.698L82.27 11.698C82.913 10.134 83.89 8.968 85.202 8.2C86.515 7.432 87.981 7.048 89.6 7.048C90.717 7.048 91.758 7.223 92.721 7.572C93.684 7.921 94.522 8.465 95.234 9.205C95.946 9.945 96.504 10.909 96.909 12.095C97.314 13.282 97.516 14.713 97.516 16.389L97.516 29.75L92.281 29.75L92.281 17.519C92.281 16.123 92.113 14.971 91.778 14.064C91.443 13.156 90.933 12.479 90.249 12.033C89.565 11.586 88.678 11.362 87.589 11.362C86.417 11.362 85.418 11.642 84.594 12.2C83.771 12.759 83.135 13.499 82.689 14.42C82.242 15.342 82.018 16.361 82.018 17.478L82.018 29.751Z"/>
+        <path d="M23.23 30.128C20.968 30.128 19.048 29.66 17.471 28.725C15.893 27.789 14.685 26.463 13.848 24.746C13.01 23.028 12.591 21.025 12.591 18.735C12.591 16.361 13.01 14.302 13.848 12.557C14.685 10.812 15.886 9.464 17.45 8.515C19.014 7.565 20.87 7.091 23.021 7.091C25.478 7.091 27.495 7.628 29.073 8.703C30.651 9.778 31.789 11.265 32.487 13.164C33.185 15.063 33.422 17.241 33.199 19.699L17.701 19.699C17.701 21.123 17.931 22.317 18.392 23.28C18.853 24.243 19.495 24.969 20.319 25.458C21.143 25.947 22.113 26.191 23.23 26.191C24.543 26.191 25.611 25.912 26.434 25.353C27.258 24.795 27.81 24.055 28.089 23.133L33.031 23.133C32.808 24.585 32.249 25.835 31.356 26.882C30.463 27.929 29.317 28.732 27.921 29.29C26.525 29.849 24.961 30.128 23.23 30.128ZM17.701 16.892L17.24 16.347L28.591 16.347L28.089 16.934C28.144 15.566 27.963 14.448 27.544 13.583C27.125 12.717 26.525 12.075 25.743 11.656C24.961 11.237 24.053 11.028 23.02 11.028C21.959 11.028 21.038 11.251 20.256 11.698C19.474 12.144 18.86 12.808 18.413 13.687C17.966 14.567 17.729 15.635 17.701 16.892Z"/>
+        <path d="M0 29.751L0 7.467L4.733 7.467L4.985 11.195L5.152 11.195C5.655 9.771 6.471 8.745 7.602 8.117C8.733 7.488 10.025 7.174 11.477 7.174C11.728 7.174 11.958 7.174 12.168 7.174C12.377 7.174 12.58 7.174 12.775 7.174L12.775 12.117C12.607 12.117 12.405 12.109 12.168 12.096C11.93 12.082 11.672 12.075 11.393 12.075C10.052 12.075 8.935 12.291 8.042 12.724C7.149 13.157 6.471 13.778 6.011 14.588C5.55 15.398 5.292 16.389 5.236 17.562L5.236 29.751Z"/>
+      </g>
+      <path fill="var(--logo-mark, #fc3108)" d="M59.008 14.345C59.008 14.346 60.621 13.013 62.365 12.395C64.912 11.493 68.015 13.017 69.365 15.253C70.777 17.592 70.356 20.868 68.423 22.782C67.444 23.752 66.173 24.412 64.851 24.761C63.166 25.205 61.236 24.267 59.872 23.328C59.002 22.731 58.282 21.483 57.91 20.498C57.374 19.078 57.758 17.353 57.205 15.673C56.985 15.007 56.807 14.373 56.404 13.415C55.441 11.702 54.711 10.778 53.13 9.524C52.133 8.732 51.417 8.326 50.56 7.959C48.858 7.231 47.786 7.176 45.987 7.207C44.719 7.229 43.682 7.269 42.476 7.67C41.183 8.101 39.92 8.777 38.964 9.759C37.334 11.434 36.877 11.701 35.939 13.951C34.911 16.419 34.839 17.828 35.096 20.468C35.418 21.789 35.59 22.331 36.084 23.337C37.556 26.334 40.41 28.836 43.699 29.588C45.445 29.987 47.276 29.848 49.696 29.347C51.328 28.753 52.117 28.263 53.405 27.176C52.413 25.851 51.325 24.295 50.929 22.639C50.14 23.35 49.493 23.93 48.499 24.338C47.268 24.843 46.135 24.779 44.812 24.545C41.704 23.997 39.86 20.676 40.096 17.699C40.256 15.658 41.173 14.383 42.831 13.197C43.806 12.499 45.169 12.029 46.373 12.042C47.128 12.05 47.448 12.215 48.561 12.576C49.649 13.216 50.256 13.523 51.155 14.427C51.86 15.134 52.168 16.222 52.359 17.035C52.551 17.856 52.658 18.595 52.715 19.434C52.86 21.539 53.471 23.077 54.603 24.818C55.312 25.91 56.049 26.741 57.446 27.704C60.075 29.516 63.076 30.27 66.271 29.569C68.096 29.168 69.205 28.509 71.198 27.192C72.619 25.728 73.342 25.11 74.152 23.242C75.289 20.623 75.636 17.603 74.623 14.834C73.627 12.111 71.883 9.641 69.165 8.332C67.639 7.597 66.231 7.2 64.717 7.121C62.576 7.009 60.004 7.455 58.203 8.64C57.669 8.991 57.151 9.423 56.613 9.959C57.711 11.291 58.558 12.827 59.008 14.345Z"/>
+      <g fill="var(--logo-letters, #fff)" font-family="Inter, Arial, sans-serif" font-size="6.1" font-weight="600" letter-spacing=".55">
+        <text x="48.3" y="41.9">YOU SPEAK</text>
+        <text x="95" y="41.9">WE DESIGN</text>
+      </g>
+      <path fill="var(--logo-divider, #fc3108)" d="M90.733 35.396H91.538V44.011H90.733Z"/>
+    </symbol>
+  </svg>
+  
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="nav" data-nav>
+    <div class="nav__bar">
+      <a class="nav__logo" href="/" aria-label="Reconnect Studio home">
+        <svg viewBox="0 0 182 45" role="img" aria-hidden="true"><use href="#logo" /></svg>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/#portfolio">Works</a>
+        <a href="/#services">Services</a>
+        <a href="/#process">Process</a>
+        <a href="/#about">About</a>
+      </nav>
+      <a class="btn btn--light nav__cta" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">
+        <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        Book A Call
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__menu" id="mobile-menu" hidden data-nav-menu>
+      <a href="/#portfolio">Works</a>
+      <a href="/#services">Services</a>
+      <a href="/#process">Process</a>
+      <a href="/#about">About</a>
+      <a class="btn btn--light" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">
+        <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        Book A Call
+      </a>
+    </div>
+  </header>
+  
+
+  <main id="main" class="case">
+    <div class="container">
+      <div class="case-bar">
+        <a class="case-bar__back" href="/#portfolio"><span aria-hidden="true">←</span> Back to work</a>
+        <div class="case-bar__actions">
+          <button class="case-bar__share" type="button" data-copy-link aria-live="polite">Copy link</button>
+          <a class="btn btn--light btn--small" href="https://shightvault.com" target="_blank" rel="noopener">View live site ↗</a>
+        </div>
+      </div>
+
+      <header class="case-head">
+        <p class="case-head__meta">June 2025 · Fashion &amp; Activewear · E-commerce Website</p>
+        <h1 class="case-head__title">Shightvault E-commerce Website</h1>
+        <p class="case-head__summary">A responsive e-commerce website for an activewear brand, built in Framer with live Shopify inventory and customer accounts.</p>
+      </header>
+    </div>
+
+    <figure class="case-cover container">
+      <img src="https://framerusercontent.com/images/nMYZjZmMT8xc78TnUK8Yx64ooI.gif" alt="Shightvault website showing the women&#39;s apparel collection" fetchpriority="high" />
+    </figure>
+
+    <div class="container">
+      <dl class="case-facts">
+        <div><dt>Client</dt><dd>Shightvault</dd></div>
+        <div><dt>Date</dt><dd>June 2025</dd></div>
+        <div><dt>Services</dt><dd>Web Design, Framer Development, Shopify Integration</dd></div>
+        
+        
+        <div><dt>Tools</dt><dd>Figma, Framer, Shopify</dd></div>
+      </dl>
+
+      <div class="case-layout">
+        <nav class="case-toc" aria-label="Jump to section">
+          <p class="case-toc__label">Jump to section</p>
+          <ol>
+            <li><a href="#overview">Overview</a></li><li><a href="#scope">What we delivered</a></li><li><a href="#work">The work</a></li>
+          </ol>
+        </nav>
+
+        <div class="case-body">
+          
+          <section class="case-section" id="overview">
+            <h2>Overview</h2>
+            <p>Shightvault is an activewear brand that makes functional, comfortable apparel for a range of activities. The brand needed a website that could showcase its products and give customers a clearer picture of who Shightvault is.</p>
+          </section>
+          
+
+          
+
+          
+          <section class="case-section" id="scope">
+            <h2>What we delivered</h2>
+            <ul class="case-list">
+              <li><strong>Responsive, high-performance build</strong><span>A fully responsive e-commerce website developed in Framer using performance best practices.</span></li><li><strong>Considered motion</strong><span>Animations and interactions used to make browsing the collection feel smooth and premium.</span></li><li><strong>Shopify store integration</strong><span>The Frameship plugin connects the brand&#39;s Shopify inventory to Framer, so products stay in sync in real time.</span></li><li><strong>Customer accounts</strong><span>Sign-up and log-in built with FramerAuth, so shoppers can save items to a favourites list.</span></li>
+            </ul>
+          </section>
+          
+
+          
+
+          
+
+          
+        </div>
+      </div>
+    </div>
+
+    
+    <section class="case-gallery container" id="work" aria-label="The work">
+      <h2 class="case-gallery__title">The work</h2>
+      
+      <figure class="case-gallery__item"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/b7ed13227551087.69424a1445f54.png" alt="Shightvault E-commerce Website — image 1" loading="lazy" decoding="async" /></figure>
+      
+      <figure class="case-gallery__item"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/631df7227551087.694248793e6a9.png" alt="Shightvault E-commerce Website — image 2" loading="lazy" decoding="async" /></figure>
+      
+      <figure class="case-gallery__item"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d76186227551087.694248793ec6e.png" alt="Shightvault E-commerce Website — image 3" loading="lazy" decoding="async" /></figure>
+      
+      <figure class="case-gallery__item"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/56b625227551087.69424a144513e.png" alt="Shightvault E-commerce Website — image 4" loading="lazy" decoding="async" /></figure>
+      
+      <figure class="case-gallery__item"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/a1e136227551087.69424a1444138.png" alt="Shightvault E-commerce Website — image 5" loading="lazy" decoding="async" /></figure>
+      
+      <figure class="case-gallery__item"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6de8d1227551087.69424a144481e.png" alt="Shightvault E-commerce Website — image 6" loading="lazy" decoding="async" /></figure>
+      
+      <figure class="case-gallery__item"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e00ebe227551087.69424a144576a.png" alt="Shightvault E-commerce Website — image 7" loading="lazy" decoding="async" /></figure>
+      
+    </section>
+    
+
+    
+    <section class="container case-quote-wrap">
+      <figure class="card quote quote--featured case-quote">
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <blockquote>Reconnect agency brought clarity to our vision from day one. The website feels polished, intuitive, and truly reflects who we are as a business. Their strategic approach made the entire process seamless.</blockquote>
+        <figcaption>
+          <img src="https://framerusercontent.com/images/EUYmAzBD9RnHC9NVjSR6i1lMJWg.png" alt="" width="38" height="38" loading="lazy" />
+          <span><strong>Godwin Otu</strong><small>Marketing Director, Shightvault</small></span>
+        </figcaption>
+      </figure>
+    </section>
+    
+
+    <section class="container case-cta">
+      <div class="cta-card case-cta__card">
+        <h2>Building something that needs to earn trust fast?</h2>
+        <p>Tell us what you're building and where it needs to go next. We'll help shape the right next step.</p>
+        <div class="case-cta__actions">
+          <a class="btn btn--light" href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener"><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Book A Call</a>
+          <a class="btn btn--dark" href="/#contact"><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>Send A Message</a>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="container case-more" aria-labelledby="more-title">
+      <h2 class="h2 h2--left" id="more-title">More work</h2>
+      <div class="case-more__grid">
+        
+        <a class="work" href="/work/see2ru-therapy">
+          <div class="work__media case-more__media"><img src="https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/803383249540501.6a0a41c7e7993.png" alt="See2ru Therapy brand identity" loading="lazy" /></div>
+          <div class="work__info"><h3>See2ru Therapy Brand Identity</h3><p>Logo Design, Brand Identity, Brand Strategy</p></div>
+        </a>
+        
+        <a class="work" href="/work/olilifood">
+          <div class="work__media case-more__media"><img src="https://framerusercontent.com/images/phUOYadSAbDnAPtGVhcECa8PBA.png" alt="OliliFood social media flyers" loading="lazy" /></div>
+          <div class="work__info"><h3>OliliFood Social Media &amp; Flyer Design</h3><p>Branding, Visual Design, Art Direction</p></div>
+        </a>
+        
+      </div>
+    </section>
+    
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <h2 class="footer__title">Partner for premium <span class="rotator" data-rotator><span>websites</span><span>brands</span><span>apps</span></span> <br class="br-md" />that drive growth.</h2>
+      <div class="footer__cols">
+        <div><h3>Email</h3><a href="mailto:studiosreconnect@gmail.com">studiosreconnect@gmail.com</a></div>
+        <div><h3>Schedule A Call</h3><a href="https://cal.com/reconnect-studios-6cxvy1/30min" target="_blank" rel="noopener">Book Now</a></div>
+        <div><h3>Social Network</h3>
+          <div class="socials">
+            <a href="https://www.linkedin.com/company/reconnect-studios/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94ZM20.44 13.3c0-3.1-1.66-4.55-3.87-4.55-1.79 0-2.59.98-3.03 1.67V8.5h-3.38c.05.95 0 11.5 0 11.5h3.38v-6.42c0-.34.02-.69.13-.93.27-.69.9-1.4 1.95-1.4 1.38 0 1.93 1.05 1.93 2.59V20h3.38l-.49-6.7Z"/></svg></a>
+            <a href="https://x.com/studioreconnect" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78L17.75 3Zm-1.08 16.2h1.7L7.4 4.73H5.58L16.67 19.2Z"/></svg></a>
+            <a href="https://wa.me/message/KYYOIW4BM64DL1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg></a>
+            <a href="https://www.instagram.com/studioreconnect/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.1 8.2c-.1-1.5-.4-2.8-1.5-3.8-1-1-2.3-1.4-3.8-1.5-1.5-.1-6-.1-7.6 0-1.5.1-2.8.4-3.8 1.4S3 6.7 2.9 8.2c-.1 1.5-.1 6 0 7.6.1 1.5.4 2.8 1.5 3.8 1 1 2.3 1.4 3.8 1.5 1.5.1 6 .1 7.6 0 1.5-.1 2.8-.4 3.8-1.5 1-1 1.4-2.3 1.5-3.8.1-1.6.1-6.1 0-7.6Zm-2 9.3a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.4.4s-4.2.1-5.4-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.4s-.1-4.2.4-5.4a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.4-.4s4.2-.1 5.4.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.4s.1 4.2-.4 5.4Z"/></svg></a>
+            <a href="https://www.behance.net/reconnectstudio" target="_blank" rel="noopener" aria-label="Behance"><svg viewBox="0 0 24 24"><path d="M9.2 11.4c.7-.4 1.2-1.1 1.2-2.1 0-2-1.5-2.8-3.4-2.8H2v11h5.2c2 0 3.8-1 3.8-3.2 0-1.4-.7-2.5-1.8-2.9ZM4.3 8.3h2.3c.9 0 1.6.3 1.6 1.2 0 .9-.6 1.3-1.5 1.3H4.3V8.3Zm2.5 7.4H4.3v-3h2.6c1 0 1.7.4 1.7 1.5s-.8 1.5-1.8 1.5ZM19.6 7.2h-4.9V8.5h4.9V7.2ZM22 13.7c0-2.4-1.4-4.4-4-4.4-2.5 0-4.2 1.9-4.2 4.3 0 2.6 1.6 4.3 4.2 4.3 2 0 3.3-.9 3.9-2.8h-2c-.2.7-1.1 1-1.8 1-1.3 0-2-.8-2-2.1H22v-.3Zm-5.9-.9c.1-1 .8-1.7 1.8-1.7 1.1 0 1.6.7 1.7 1.7h-3.5Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div><h3>Menu</h3><nav class="footer__links" aria-label="Footer"><a href="/#portfolio">Works</a><a href="/#services">Services</a><a href="/#process">Process</a><a href="/#about">About</a></nav></div>
+        <div><h3>Legal</h3><nav class="footer__links footer__links--stack" aria-label="Legal"><a href="https://reconnectstudio.framer.website/terms" target="_blank" rel="noopener">Terms of service</a><a href="https://reconnectstudio.framer.website/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a></nav></div>
+        <p class="footer__copy">© 2026 Reconnect Studio</p>
+      </div>
+    </div>
+    <svg class="footer__mark" viewBox="0 0 182 45" aria-hidden="true"><use href="#logo" /></svg>
+  </footer>
+  
+  <script src="/main.js" defer></script>
+</body>
+</html>
