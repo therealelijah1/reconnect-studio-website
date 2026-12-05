@@ -1,6 +1,13 @@
 /* Reconnect Studio — coded rebuild of the Framer site
    Tokens first, then layout, then sections. Mobile-first; breakpoints at 640 / 900 / 1200. */
 
+/* Fallback fonts tuned to Mona Sans / Inter metrics (measured), so text doesn't
+   re-wrap or jump when the web fonts finish loading. */
+@font-face { font-family: "Mona Sans Fallback"; src: local("Arial"), local("Helvetica"); font-weight: 300 549; size-adjust: 105.7%; ascent-override: 103.1%; descent-override: 30.3%; line-gap-override: 0%; }
+@font-face { font-family: "Mona Sans Fallback"; src: local("Arial Bold"), local("Arial"), local("Helvetica Bold"); font-weight: 550 800; size-adjust: 99.3%; ascent-override: 109.8%; descent-override: 32.2%; line-gap-override: 0%; }
+@font-face { font-family: "Inter Fallback"; src: local("Arial"), local("Helvetica"); font-weight: 100 449; size-adjust: 104.6%; ascent-override: 92.7%; descent-override: 22.9%; line-gap-override: 0%; }
+@font-face { font-family: "Inter Fallback"; src: local("Arial"), local("Helvetica"); font-weight: 450 800; size-adjust: 106.5%; ascent-override: 91.1%; descent-override: 22.5%; line-gap-override: 0%; }
+
 :root {
   --bg: #121210;
   --surface: #1f1f1c;
@@ -13,8 +20,8 @@
   --primary: #fc3108;
   --primary-hot: #ff462e;
 
-  --font-display: "Mona Sans", "Inter", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, sans-serif;
+  --font-display: "Mona Sans", "Mona Sans Fallback", system-ui, sans-serif;
+  --font-body: "Inter", "Inter Fallback", system-ui, sans-serif;
 
   --max: 1120px;
   --gutter: clamp(18px, 4.5vw, 40px);
